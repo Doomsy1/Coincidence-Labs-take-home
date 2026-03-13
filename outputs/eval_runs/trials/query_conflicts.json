@@ -1,0 +1,67 @@
+{
+  "query": "What clinical trials have been conducted with NVX-0228?",
+  "classification_model": "gpt-5-mini-2025-08-07",
+  "conflicts": [
+    {
+      "conflict_id": "conflict::indication::complementary_evidence",
+      "property_name": "Indication",
+      "grouping_key": "other::indication",
+      "comparison_scope": "property",
+      "comparison_key": "other::indication",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-3",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-1"
+      ],
+      "reasoning": "Both claims refer to treatment for advanced, treatment-refractory malignancies and are consistent. Claim 1 specifies a Phase I cohort of patients with advanced hematologic malignancies refractory to \u22652 prior lines (NCT05123456), while Claim 2 states a broader indication of 'advanced malignancies refractory to standard therapy' without specifying disease type or prior-line requirement. Claim 2 therefore provides a broader/general statement that complements the more specific trial enrollment described in Claim 1.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::enrollment::temporal_update",
+      "property_name": "Enrollment",
+      "grouping_key": "other::enrollment",
+      "comparison_scope": "property",
+      "comparison_key": "other::enrollment",
+      "status": "temporal_update",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-4",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-2"
+      ],
+      "reasoning": "Both claims refer to the same trial (NCT05123456, Phase I). Claim 1 reports 48 patients dosed (total at an earlier readout), while Claim 2 reports an expanded enrollment of 85 in a later abstract. The difference is best explained by enrollment increasing over time.",
+      "resolution_confidence": 0.95,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::grade_3_4_thrombocytopenia_incidence::agreement",
+      "property_name": "Grade 3/4 Thrombocytopenia incidence",
+      "grouping_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+      "comparison_scope": "property",
+      "comparison_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+      "status": "agreement",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-3"
+      ],
+      "reasoning": "Both claims report Grade 3\u20134 thrombocytopenia as clinical adverse event rates and the numeric values (5% vs 8%) are materially consistent; no direct methodological or population-level contradiction is given (one is a Phase I trial with sample size 85, the other is a comparative discussion without sample size).",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "conflict_count": 3
+}

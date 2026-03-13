@@ -1,0 +1,273 @@
+[
+  {
+    "event_type": "pipeline_step",
+    "step": "query_received",
+    "timestamp": "2026-03-13T08:50:34.167347Z",
+    "inputs": {
+      "query": "What resistance mechanisms have been identified?",
+      "top_papers": 4,
+      "top_chunks": 8
+    },
+    "outputs": {
+      "status": "received"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "query_planned",
+    "timestamp": "2026-03-13T08:50:54.919520Z",
+    "inputs": {
+      "query": "What resistance mechanisms have been identified?"
+    },
+    "outputs": {
+      "category": "resistance",
+      "must_have_properties": [
+        "resistance mechanism",
+        "mutation",
+        "amplification",
+        "gene expression",
+        "phenotypic change",
+        "cross-resistance",
+        "prevalence"
+      ],
+      "expected_units": [
+        "%",
+        "cases",
+        "fold-change",
+        "mutant allele frequency"
+      ],
+      "preferred_sections": [
+        "Results",
+        "Discussion",
+        "Abstract"
+      ],
+      "follow_up_terms": [
+        "acquired resistance",
+        "intrinsic resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "gene amplification",
+        "drug efflux",
+        "ABCB1",
+        "EMT",
+        "histologic transformation",
+        "lineage switch",
+        "cross-resistance"
+      ],
+      "comparison_rules": [
+        "same mechanism with contradictory presence in same cohort -> direct_conflict",
+        "different reported prevalence for same mechanism -> methodological_variation if assay/cohort differs; temporal_update if later/larger dataset",
+        "cell-line or in vitro reports vs patient-sample reports -> different_population",
+        "mutation-based measures vs expression-based measures -> incomparable_measurement",
+        "reports of cross-resistance vs mono-resistance should be evaluated as methodological_variation if tested with different drugs/panels"
+      ],
+      "retrieval_queries": [
+        "What resistance mechanisms have been identified?",
+        "resistance mechanism",
+        "mutation",
+        "amplification",
+        "gene expression",
+        "phenotypic change",
+        "cross-resistance",
+        "prevalence",
+        "acquired resistance",
+        "intrinsic resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "gene amplification",
+        "drug efflux",
+        "ABCB1",
+        "EMT",
+        "histologic transformation",
+        "lineage switch"
+      ],
+      "retrieval_query_count": 19,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 20748
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "papers_ranked",
+    "timestamp": "2026-03-13T08:50:55.379900Z",
+    "inputs": {
+      "retrieval_queries": [
+        "What resistance mechanisms have been identified?",
+        "resistance mechanism",
+        "mutation",
+        "amplification",
+        "gene expression",
+        "phenotypic change",
+        "cross-resistance",
+        "prevalence",
+        "acquired resistance",
+        "intrinsic resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "gene amplification",
+        "drug efflux",
+        "ABCB1",
+        "EMT",
+        "histologic transformation",
+        "lineage switch"
+      ],
+      "retrieval_query_count": 19,
+      "top_papers_requested": 4
+    },
+    "outputs": {
+      "top_paper_count": 4,
+      "top_paper_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_paper_scores": [
+        0.5121961236000061,
+        0.5000417232513428,
+        0.49000105261802673,
+        0.3608587086200714
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "selected_summary_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::summary",
+        "NVX-0228_Updated_Phase1_Results_2025::summary",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::summary"
+      ],
+      "_model": "text-embedding-3-small"
+    },
+    "latency_ms": 455
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_initial",
+    "timestamp": "2026-03-13T08:50:55.444262Z",
+    "inputs": {
+      "top_paper_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_chunks_requested": 8
+    },
+    "outputs": {
+      "selected_chunk_count": 8,
+      "selected_chunk_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+      ],
+      "selected_chunk_paper_ids": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ]
+    },
+    "latency_ms": 63
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "claims_extracted",
+    "timestamp": "2026-03-13T08:51:29.881983Z",
+    "inputs": {
+      "selected_chunk_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+      ],
+      "selected_chunk_count": 8
+    },
+    "outputs": {
+      "batch_count": 8,
+      "raw_claim_count": 20,
+      "claim_count": 20,
+      "dropped_claim_count": 0,
+      "claims_artifact": "query_claims.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 34436
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "conflicts_grouped",
+    "timestamp": "2026-03-13T08:51:29.893640Z",
+    "inputs": {
+      "claim_count": 20
+    },
+    "outputs": {
+      "conflict_count": 0,
+      "singleton_count": 20,
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 0,
+      "conflicts_artifact": "query_conflicts.json",
+      "singletons_artifact": "query_singletons.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 6
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "adaptive_retrieval_skipped",
+    "timestamp": "2026-03-13T08:51:29.895655Z",
+    "inputs": {
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 0
+    },
+    "outputs": {
+      "status": "skipped",
+      "reason": "adaptive retrieval not triggered"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_followup",
+    "timestamp": "2026-03-13T08:51:29.897666Z",
+    "inputs": {
+      "follow_up_query_count": 0
+    },
+    "outputs": {
+      "status": "skipped",
+      "selected_chunk_count": 0,
+      "selected_chunk_ids": [],
+      "reason": "adaptive retrieval not triggered"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "final_synthesis_generated",
+    "timestamp": "2026-03-13T08:52:17.768021Z",
+    "inputs": {
+      "claim_count": 20,
+      "conflict_count": 0,
+      "singleton_count": 20
+    },
+    "outputs": {
+      "status": "completed",
+      "result_artifact": "query_results.json",
+      "answer_artifact": "query_answer.json",
+      "markdown_artifact": "query_answer.md",
+      "citation_count": 5,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 47869
+  }
+]

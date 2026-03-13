@@ -1,0 +1,42 @@
+{
+  "query": "What is the IC50 of NVX-0228?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::ic50_acetyl_lysine_displacement_assays::NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-2",
+      "property_name": "IC50 (ACETYL-LYSINE-DISPLACEMENT-ASSAYS)",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-2",
+      "claim_type": "ic50",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+      "value_text": "Assays utilizing acetyl-lysine displacement readouts may underestimate the potency of NVX-0228"
+    },
+    {
+      "singleton_id": "singleton::ic50_brd2_bd2::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-4",
+      "property_name": "IC50 (BRD2-BD2)",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-4",
+      "claim_type": "ic50",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+      "value_text": "> 1 \u03bcM"
+    },
+    {
+      "singleton_id": "singleton::ic50_brd3_bd2::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-5",
+      "property_name": "IC50 (BRD3-BD2)",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-5",
+      "claim_type": "ic50",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+      "value_text": "> 1 \u03bcM"
+    },
+    {
+      "singleton_id": "singleton::ic50_ic50::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-1",
+      "property_name": "IC50",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-1",
+      "claim_type": "ic50",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "10.2 nM (95% CI: 8.4-12.4 nM)"
+    }
+  ],
+  "singleton_count": 4
+}

@@ -1,0 +1,441 @@
+{
+  "query": "What resistance mechanisms have been identified?",
+  "synthesis_model": "gpt-5-mini-2025-08-07",
+  "answer_markdown": "## Question\nWhat resistance mechanisms have been identified?\n\n## Short Answer\nCK2\u2011mediated BRD4 phosphorylation at S492/S498 is the dominant, clinically observed mechanism (3/8 = 37.5% in a Phase I acquired\u2011resistance cohort; 9/14 = 64% of progression biopsies with 0/14 matched baseline), and it reduces NVX\u20110228 BD1 binding by ~40\u2011fold \u2014 suggesting combinations with CK2 inhibitors (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12; NVX-0228_Updated_Phase1_Results_2025, p.10). Other mechanisms observed: BRD4 expression downregulation (2/8, 25%), BRD2/BRD3 compensation / alternative enhancer pathway activation (2/8, 25%), SPOP mutations (3/14, 21%), and MYC amplification independent of BRD4 (2/14, 14%); one patient had no identifiable mechanism (NVX-0228_Updated_Phase1_Results_2025, p.10; BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n\n## Evidence From Multiple Papers\n- BRD4 S492/S498 phosphorylation (CK2\u2011mediated) identified in paired biopsies: 3/8 (37.5%) of Phase I acquired\u2011resistance patients (NVX-0228_Updated_Phase1_Results_2025, p.10) and 9/14 (64%) of progression samples vs 0/14 matched baseline (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12). \n- Functional/molecular impact: phosphorylation at S492/S498 alters BD1 conformation and reduces NVX\u20110228 binding affinity by \u224840\u2011fold (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n- Additional clinical genomic/biomarker findings: BRD4 downregulation (2/8) and BRD2/BRD3 compensation (2/8) in the Phase I cohort (NVX-0228_Updated_Phase1_Results_2025, p.10); SPOP mutations (3/14) and MYC amplification (2/14) in the comparative cohort (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n- Therapeutic implication: CK2 inhibitors proposed to overcome phosphorylation\u2011mediated resistance (BRD4_Inhibitors_Hematologic_Comparative_2024, p.16; NVX-0228_Updated_Phase1_Results_2025, p.15).\n- Binding\u2011mode context: structural work reports NVX\u20110228 as an allosteric BD1 modulator (vulnerable to ZA/BC loop alterations but less to acetyl\u2011lysine pocket mutations) (NVX-0228_Structural_Basis_Selectivity_2023, p.11), whereas earlier work described a competitive acetyl\u2011lysine pocket mechanism \u2014 this affects which mutations are expected to confer resistance (NVX-0228_Novel_BRD4_Inhibitor_2023, p.13; NVX-0228_Structural_Basis_Selectivity_2023, p.11).\n\n## Conflicts and How to Interpret Them\n- The prevalence and role of BRD4 S492/S498 phosphorylation are supported across studies (complementary evidence): cohorts differ in size but consistently show enrichment in progression/acquired\u2011resistance samples and mechanistic loss of drug binding; this is not a contradiction but convergent evidence (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12; NVX-0228_Updated_Phase1_Results_2025, p.10).\n- There is a methodological/interpretive debate about NVX\u20110228's binding mode (competitive vs allosteric). This is not listed as a direct conflict here, but it changes mechanistic predictions: if NVX\u20110228 is competitive, acetyl\u2011lysine pocket mutations are likely drivers; if allosteric, ZA/BC loop alterations or phosphorylation\u2011induced conformational changes are more relevant (NVX-0228_Novel_BRD4_Inhibitor_2023, p.13; NVX-0228_Structural_Basis_Selectivity_2023, p.11). Treat the binding\u2011mode question as a key determinant of which molecular alterations will confer resistance.\n\n## Bottom-Line Synthesis\nCK2\u2011mediated phosphorylation of BRD4 at S492/S498 is the primary, clinically observed resistance mechanism to NVX\u20110228 (enriched in progression samples and functionally reduces BD1 binding ~40\u2011fold). A set of secondary mechanisms\u2014BRD4 downregulation, BRD2/BRD3 compensation, SPOP mutations, and MYC amplification\u2014also occur at lower frequencies. The clinical relevance and best counterstrategies depend on NVX\u20110228's binding mode (competitive vs allosteric), which informs whether pocket mutations or loop/phosphorylation\u2011driven conformational changes will predominate.\n\n## Citations\nNVX-0228_Updated_Phase1_Results_2025 | Safety and Efficacy of NVX-0228: Updated Phase I Results | p.10\nNVX-0228_Updated_Phase1_Results_2025 | Safety and Efficacy of NVX-0228: Updated Phase I Results | p.15\nBRD4_Inhibitors_Hematologic_Comparative_2024 | BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study | p.12\nBRD4_Inhibitors_Hematologic_Comparative_2024 | BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study | p.16\nNVX-0228_Structural_Basis_Selectivity_2023 | Structural Basis of NVX-0228 Selectivity for BRD4 | p.11\nNVX-0228_Structural_Basis_Selectivity_2023 | Structural Basis of NVX-0228 Selectivity for BRD4 | p.2\nNVX-0228_Novel_BRD4_Inhibitor_2023 | NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity | p.13\nNVX-0228_Novel_BRD4_Inhibitor_2023 | NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity | p.1",
+  "selected_chunk_ids": [
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+    "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+    "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+  ],
+  "supporting_chunk_ids": [
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+    "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+    "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1"
+  ],
+  "claim_count": 17,
+  "conflict_count": 1,
+  "citation_count": 8,
+  "answer_package": {
+    "query": "What resistance mechanisms have been identified?",
+    "short_answer": "Primary: CK2\u2011mediated BRD4 phosphorylation at S492/S498 \u2014 seen in 3/8 (37.5%) of Phase I acquired\u2011resistance biopsies and 9/14 (64%) of progression biopsies (0/14 at baseline); phosphorylation reduces NVX\u20110228 BD1 binding \u224840\u2011fold and motivates CK2 inhibitor combinations. Other identified mechanisms: BRD4 expression downregulation (2/8, 25%), BRD2/BRD3 compensation / alternative enhancer activation (2/8, 25%), SPOP mutations (3/14, 21%), MYC amplification independent of BRD4 (2/14, 14%); 1/8 had no identifiable mechanism. The competitive vs allosteric binding\u2011mode debate affects which molecular alterations (acetyl\u2011lysine pocket vs ZA/BC loops or phosphorylation) are predicted to drive resistance.",
+    "evidence": [
+      {
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "dense_score": 0.5327659249305725,
+        "lexical_score": 1.0,
+        "final_score": 0.7430212587118149,
+        "selection_reason": "Selected from Results - Resistance Mechanisms with dense=0.533, lexical=1.000, final=0.743."
+      },
+      {
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "dense_score": 0.4958379864692688,
+        "lexical_score": 1.0,
+        "final_score": 0.722710892558098,
+        "selection_reason": "Selected from Results - Resistance Mechanisms with dense=0.496, lexical=1.000, final=0.723."
+      },
+      {
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "dense_score": 0.4116920232772827,
+        "lexical_score": 1.0,
+        "final_score": 0.6764306128025055,
+        "selection_reason": "Selected from Discussion with dense=0.412, lexical=1.000, final=0.676."
+      },
+      {
+        "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+        "dense_score": 0.36453139781951904,
+        "lexical_score": 1.0,
+        "final_score": 0.6504922688007355,
+        "selection_reason": "Selected from Discussion with dense=0.365, lexical=1.000, final=0.650."
+      },
+      {
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "dense_score": 0.3710434138774872,
+        "lexical_score": 0.5,
+        "final_score": 0.554073877632618,
+        "selection_reason": "Selected from Discussion with dense=0.371, lexical=0.500, final=0.554."
+      },
+      {
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "dense_score": 0.3383824825286865,
+        "lexical_score": 0.5,
+        "final_score": 0.5161103653907776,
+        "selection_reason": "Selected from Abstract with dense=0.338, lexical=0.500, final=0.516."
+      },
+      {
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "dense_score": 0.3434976637363434,
+        "lexical_score": 1.0,
+        "final_score": 0.4389237150549889,
+        "selection_reason": "Selected from Discussion with dense=0.343, lexical=1.000, final=0.439."
+      },
+      {
+        "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2",
+        "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+        "dense_score": 0.3673335909843445,
+        "lexical_score": 0.5,
+        "final_score": 0.2920334750413895,
+        "selection_reason": "Selected from Introduction with dense=0.367, lexical=0.500, final=0.292."
+      }
+    ],
+    "conflicts": [
+      {
+        "conflict_id": "conflict::brd4_phosphorylation_prevalence_s492_s498::complementary_evidence",
+        "property_name": "BRD4 phosphorylation prevalence (S492/S498)",
+        "grouping_key": "resistance_phosphorylation_prevalence::brd4-s492-s498",
+        "comparison_scope": "property",
+        "comparison_key": "resistance_phosphorylation_prevalence::brd4-s492-s498",
+        "status": "complementary_evidence",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024",
+          "NVX-0228_Updated_Phase1_Results_2025"
+        ],
+        "claim_ids": [
+          "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-1",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-1",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-2",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-3",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-2"
+        ],
+        "reasoning": "All claims consistently indicate BRD4 S492/S498 phosphorylation is associated with acquired/progression samples (3/8 in one cohort; 9/14 in progression biopsies with 0/14 at matched baseline), provide mechanistic support (~40-fold reduction in NVX-0228 binding affinity), label it a dominant resistance mechanism, and propose CK2 inhibitor combinations. The claims add complementary prevalence, temporal (baseline vs progression), mechanistic, and therapeutic-suggestion evidence without contradiction.",
+        "resolution_confidence": 0.9,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      }
+    ],
+    "synthesis": "## Question\nWhat resistance mechanisms have been identified?\n\n## Short Answer\nCK2\u2011mediated BRD4 phosphorylation at S492/S498 is the dominant, clinically observed mechanism (3/8 = 37.5% in a Phase I acquired\u2011resistance cohort; 9/14 = 64% of progression biopsies with 0/14 matched baseline), and it reduces NVX\u20110228 BD1 binding by ~40\u2011fold \u2014 suggesting combinations with CK2 inhibitors (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12; NVX-0228_Updated_Phase1_Results_2025, p.10). Other mechanisms observed: BRD4 expression downregulation (2/8, 25%), BRD2/BRD3 compensation / alternative enhancer pathway activation (2/8, 25%), SPOP mutations (3/14, 21%), and MYC amplification independent of BRD4 (2/14, 14%); one patient had no identifiable mechanism (NVX-0228_Updated_Phase1_Results_2025, p.10; BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n\n## Evidence From Multiple Papers\n- BRD4 S492/S498 phosphorylation (CK2\u2011mediated) identified in paired biopsies: 3/8 (37.5%) of Phase I acquired\u2011resistance patients (NVX-0228_Updated_Phase1_Results_2025, p.10) and 9/14 (64%) of progression samples vs 0/14 matched baseline (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12). \n- Functional/molecular impact: phosphorylation at S492/S498 alters BD1 conformation and reduces NVX\u20110228 binding affinity by \u224840\u2011fold (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n- Additional clinical genomic/biomarker findings: BRD4 downregulation (2/8) and BRD2/BRD3 compensation (2/8) in the Phase I cohort (NVX-0228_Updated_Phase1_Results_2025, p.10); SPOP mutations (3/14) and MYC amplification (2/14) in the comparative cohort (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12).\n- Therapeutic implication: CK2 inhibitors proposed to overcome phosphorylation\u2011mediated resistance (BRD4_Inhibitors_Hematologic_Comparative_2024, p.16; NVX-0228_Updated_Phase1_Results_2025, p.15).\n- Binding\u2011mode context: structural work reports NVX\u20110228 as an allosteric BD1 modulator (vulnerable to ZA/BC loop alterations but less to acetyl\u2011lysine pocket mutations) (NVX-0228_Structural_Basis_Selectivity_2023, p.11), whereas earlier work described a competitive acetyl\u2011lysine pocket mechanism \u2014 this affects which mutations are expected to confer resistance (NVX-0228_Novel_BRD4_Inhibitor_2023, p.13; NVX-0228_Structural_Basis_Selectivity_2023, p.11).\n\n## Conflicts and How to Interpret Them\n- The prevalence and role of BRD4 S492/S498 phosphorylation are supported across studies (complementary evidence): cohorts differ in size but consistently show enrichment in progression/acquired\u2011resistance samples and mechanistic loss of drug binding; this is not a contradiction but convergent evidence (BRD4_Inhibitors_Hematologic_Comparative_2024, p.12; NVX-0228_Updated_Phase1_Results_2025, p.10).\n- There is a methodological/interpretive debate about NVX\u20110228's binding mode (competitive vs allosteric). This is not listed as a direct conflict here, but it changes mechanistic predictions: if NVX\u20110228 is competitive, acetyl\u2011lysine pocket mutations are likely drivers; if allosteric, ZA/BC loop alterations or phosphorylation\u2011induced conformational changes are more relevant (NVX-0228_Novel_BRD4_Inhibitor_2023, p.13; NVX-0228_Structural_Basis_Selectivity_2023, p.11). Treat the binding\u2011mode question as a key determinant of which molecular alterations will confer resistance.\n\n## Bottom-Line Synthesis\nCK2\u2011mediated phosphorylation of BRD4 at S492/S498 is the primary, clinically observed resistance mechanism to NVX\u20110228 (enriched in progression samples and functionally reduces BD1 binding ~40\u2011fold). A set of secondary mechanisms\u2014BRD4 downregulation, BRD2/BRD3 compensation, SPOP mutations, and MYC amplification\u2014also occur at lower frequencies. The clinical relevance and best counterstrategies depend on NVX\u20110228's binding mode (competitive vs allosteric), which informs whether pocket mutations or loop/phosphorylation\u2011driven conformational changes will predominate.\n",
+    "citations": [
+      {
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "page": 9,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "page": 14,
+        "quote_span": null
+      },
+      {
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "page": 11,
+        "quote_span": null
+      },
+      {
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "page": 15,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+        "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "page": 10,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+        "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2",
+        "page": 1,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "page": 12,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "page": 0,
+        "quote_span": null
+      }
+    ],
+    "trace_summary": {
+      "step_count": 9,
+      "retrieved_chunk_count": 8,
+      "claim_count": 17,
+      "conflict_count": 1,
+      "cited_paper_count": 4
+    },
+    "trace": [
+      {
+        "event_type": "pipeline_step",
+        "step": "query_received",
+        "timestamp": "2026-03-13T16:22:24.364346Z",
+        "inputs": {
+          "query": "What resistance mechanisms have been identified?",
+          "top_papers": 4,
+          "top_chunks": 8
+        },
+        "outputs": {
+          "status": "received"
+        },
+        "latency_ms": 0
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "query_planned",
+        "timestamp": "2026-03-13T16:22:47.381177Z",
+        "inputs": {
+          "query": "What resistance mechanisms have been identified?"
+        },
+        "outputs": {
+          "category": "resistance",
+          "must_have_properties": [
+            "resistance mechanism",
+            "prevalence",
+            "mutation",
+            "biomarker",
+            "molecular context"
+          ],
+          "expected_units": [
+            "%",
+            "cases",
+            "per-patient"
+          ],
+          "preferred_sections": [
+            "Results",
+            "Discussion",
+            "Abstract"
+          ],
+          "follow_up_terms": [
+            "acquired resistance",
+            "primary resistance",
+            "secondary mutation",
+            "gatekeeper mutation",
+            "bypass signaling",
+            "drug efflux",
+            "target amplification",
+            "splice variant",
+            "loss of function"
+          ],
+          "comparison_rules": [
+            "direct_conflict: same context, contradictory claims",
+            "methodological_variation: same mechanism reported using different models/assays (cell lines vs patients)",
+            "temporal_update: later data cuts or larger cohorts supersede earlier reports",
+            "different_population: prevalence differences across tumor types, species, or clinical cohorts",
+            "incomparable_measurement: molecular mechanism evidence vs phenotypic resistance rates are different evidence types"
+          ],
+          "retrieval_queries": [
+            "What resistance mechanisms have been identified?",
+            "resistance mechanism",
+            "prevalence",
+            "mutation",
+            "biomarker",
+            "molecular context",
+            "acquired resistance",
+            "primary resistance",
+            "secondary mutation",
+            "gatekeeper mutation",
+            "bypass signaling",
+            "drug efflux",
+            "target amplification",
+            "splice variant",
+            "loss of function"
+          ],
+          "retrieval_query_count": 15,
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 23015
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "papers_ranked",
+        "timestamp": "2026-03-13T16:22:47.984896Z",
+        "inputs": {
+          "retrieval_queries": [
+            "What resistance mechanisms have been identified?",
+            "resistance mechanism",
+            "prevalence",
+            "mutation",
+            "biomarker",
+            "molecular context",
+            "acquired resistance",
+            "primary resistance",
+            "secondary mutation",
+            "gatekeeper mutation",
+            "bypass signaling",
+            "drug efflux",
+            "target amplification",
+            "splice variant",
+            "loss of function"
+          ],
+          "retrieval_query_count": 15,
+          "top_papers_requested": 4
+        },
+        "outputs": {
+          "top_paper_count": 4,
+          "top_paper_ids": [
+            "NVX-0228_Structural_Basis_Selectivity_2023",
+            "NVX-0228_Updated_Phase1_Results_2025",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023"
+          ],
+          "top_paper_scores": [
+            0.510028600692749,
+            0.49001938104629517,
+            0.48870623111724854,
+            0.3795442581176758
+          ],
+          "embedding_model": "text-embedding-3-small",
+          "selected_summary_ids": [
+            "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+            "NVX-0228_Updated_Phase1_Results_2025::summary",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::summary",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::summary"
+          ],
+          "_model": "text-embedding-3-small"
+        },
+        "latency_ms": 601
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "chunks_selected_initial",
+        "timestamp": "2026-03-13T16:22:48.031084Z",
+        "inputs": {
+          "top_paper_ids": [
+            "NVX-0228_Structural_Basis_Selectivity_2023",
+            "NVX-0228_Updated_Phase1_Results_2025",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023"
+          ],
+          "top_chunks_requested": 8
+        },
+        "outputs": {
+          "selected_chunk_count": 8,
+          "selected_chunk_ids": [
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+            "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+            "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+          ],
+          "selected_chunk_paper_ids": [
+            "BRD4_Inhibitors_Hematologic_Comparative_2024",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023",
+            "NVX-0228_Structural_Basis_Selectivity_2023",
+            "NVX-0228_Updated_Phase1_Results_2025"
+          ]
+        },
+        "latency_ms": 43
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "claims_extracted",
+        "timestamp": "2026-03-13T16:23:28.413405Z",
+        "inputs": {
+          "selected_chunk_ids": [
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+            "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+            "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+          ],
+          "selected_chunk_count": 8
+        },
+        "outputs": {
+          "batch_count": 8,
+          "raw_claim_count": 17,
+          "claim_count": 17,
+          "dropped_claim_count": 0,
+          "claims_artifact": "query_claims.json",
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 40381
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "conflicts_grouped",
+        "timestamp": "2026-03-13T16:23:35.305505Z",
+        "inputs": {
+          "claim_count": 17
+        },
+        "outputs": {
+          "conflict_count": 1,
+          "singleton_count": 11,
+          "needs_more_retrieval_conflict_count": 0,
+          "follow_up_query_count": 0,
+          "conflicts_artifact": "query_conflicts.json",
+          "singletons_artifact": "query_singletons.json",
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 6890
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "adaptive_retrieval_skipped",
+        "timestamp": "2026-03-13T16:23:35.307513Z",
+        "inputs": {
+          "needs_more_retrieval_conflict_count": 0,
+          "follow_up_query_count": 0
+        },
+        "outputs": {
+          "status": "skipped",
+          "reason": "adaptive retrieval not triggered"
+        },
+        "latency_ms": 0
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "chunks_selected_followup",
+        "timestamp": "2026-03-13T16:23:35.308519Z",
+        "inputs": {
+          "follow_up_query_count": 0
+        },
+        "outputs": {
+          "status": "skipped",
+          "selected_chunk_count": 0,
+          "selected_chunk_ids": [],
+          "reason": "adaptive retrieval not triggered"
+        },
+        "latency_ms": 0
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "final_synthesis_generated",
+        "timestamp": "2026-03-13T16:24:20.920175Z",
+        "inputs": {
+          "claim_count": 17,
+          "conflict_count": 1,
+          "singleton_count": 11
+        },
+        "outputs": {
+          "status": "completed",
+          "result_artifact": "query_results.json",
+          "answer_artifact": "query_answer.json",
+          "markdown_artifact": "query_answer.md",
+          "citation_count": 8,
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 45610
+      }
+    ]
+  }
+}

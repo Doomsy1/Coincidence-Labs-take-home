@@ -1,0 +1,541 @@
+{
+  "query": "What is the IC50 of NVX-0228?",
+  "query_plan": {
+    "category": "potency",
+    "must_have_properties": [
+      "IC50",
+      "Kd",
+      "selectivity"
+    ],
+    "expected_units": [
+      "nM",
+      "uM"
+    ],
+    "preferred_sections": [
+      "Results",
+      "Abstract",
+      "Methods"
+    ],
+    "follow_up_terms": [
+      "NVX0228",
+      "cellular IC50",
+      "biochemical IC50",
+      "half-maximal inhibitory concentration",
+      "enzyme inhibition"
+    ],
+    "comparison_rules": [
+      "IC50 and Kd are incomparable_measurement \u2014 related but structurally different",
+      "IC50 values from different assay types are methodological_variation not direct_conflict",
+      "Prefer values that report assay conditions (cell line, enzyme, substrate, incubation time); if later paper reports larger dataset or explicit superset, treat as temporal_update"
+    ],
+    "focus_entities": [
+      "NVX-0228",
+      "BRD4",
+      "BD1",
+      "BD2"
+    ],
+    "disallowed_targets": [
+      "NVX-0227",
+      "NVX-0229",
+      "NVX-248",
+      "CYP3A4"
+    ],
+    "adaptive_query_templates": [
+      "NVX-0228 IC50",
+      "NVX-0228 \"IC50\" nM uM",
+      "NVX-0228 \"cellular IC50\" OR \"biochemical IC50\"",
+      "NVX-0228 \"half-maximal inhibitory concentration\"",
+      "NVX-0228 IC50 site:methods OR site:supplementary",
+      "NVX-0228 orthogonal assay",
+      "NVX-0228 assay discrepancy",
+      "NVX-0228 full-length BRD4"
+    ]
+  },
+  "retrieval_queries": [
+    "What is the IC50 of NVX-0228?",
+    "NVX-0228 IC50",
+    "NVX-0228 Kd",
+    "NVX-0228 selectivity",
+    "NVX0228",
+    "NVX-0228 cellular IC50",
+    "NVX-0228 biochemical IC50",
+    "NVX-0228 half-maximal inhibitory concentration",
+    "NVX-0228 enzyme inhibition"
+  ],
+  "scoring_weights": {
+    "dense": 0.65,
+    "lexical": 0.25,
+    "section_prior": 0.1
+  },
+  "selection_policy": {
+    "top_papers": 4,
+    "max_chunks_per_paper": 2,
+    "min_distinct_papers": 3,
+    "followup_chunks": [
+      "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3"
+    ]
+  },
+  "claim_summary": {
+    "claim_count": 18,
+    "raw_claim_count": 20,
+    "dropped_claim_count": 2,
+    "claims_by_type": {
+      "ic50": 11,
+      "selectivity_ratio": 5,
+      "kd": 2
+    },
+    "claims_by_paper": {
+      "NVX-0228_Novel_BRD4_Inhibitor_2023": 6,
+      "NVX-0228_Structural_Basis_Selectivity_2023": 4,
+      "NVX-0228_Pharmacokinetic_Profile_2024": 5,
+      "NVX-0228_Updated_Phase1_Results_2025": 2,
+      "BRD4_Inhibitors_Hematologic_Comparative_2024": 1
+    },
+    "claims_artifact": "query_claims.json"
+  },
+  "conflict_summary": {
+    "conflict_count": 6,
+    "statuses": {
+      "methodological_variation": 5,
+      "incomparable_measurement": 1
+    },
+    "followup_triggered": true,
+    "followup_added_chunk_count": 1,
+    "conflicts_artifact": "query_conflicts.json"
+  },
+  "singleton_summary": {
+    "singleton_count": 4,
+    "singletons_artifact": "query_singletons.json"
+  },
+  "conflicts": [
+    {
+      "conflict_id": "conflict::ic50_brd4_bd1::methodological_variation",
+      "property_name": "ic50 (brd4-bd1)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3::claim-1"
+      ],
+      "reasoning": "All six claims report IC50 for BRD4-BD1 but give different numeric values (range ~8.5\u201315.3 nM). The reports differ in assay platform and context (TR\u2011FRET with full\u2011length protein, AlphaScreen, optimized biochemical assay, SAR assay unspecified, validated central lab in a Phase I cohort, recombinant full\u2011length BRD4 from Sf9), and some note construct/assay-related differences. These methodological differences plausibly explain the numeric variation rather than true contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::ic50_brd4_bd2::methodological_variation",
+      "property_name": "ic50 (brd4-bd2)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-2",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-2"
+      ],
+      "reasoning": "Both claims report IC50 for BRD4-BD2 with similar magnitudes (600 nM vs 722 nM) and both involve TR-FRET, but Claim 2 specifies a validated TR-FRET using full-length BRD4 and a sample size of 3 while Claim 1 reports selectivity profiling and consistency across AlphaScreen, TR-FRET, and ITC without specifying construct. The small numeric difference is plausibly due to methodological/construct differences rather than true disagreement.",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": true,
+      "recommended_followup_queries": [
+        "NVX-0228 BRD4-BD2 IC50 assay construct",
+        "NVX-0228 TR-FRET full-length BRD4 IC50 600 nM 722 nM",
+        "NVX-0228 selectivity profiling AlphaScreen TR-FRET ITC BRD4-BD2 methods"
+      ]
+    },
+    {
+      "conflict_id": "conflict::bd1_bd2_selectivity_ratio_brd4::methodological_variation",
+      "property_name": "bd1/bd2 selectivity ratio (brd4)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-2"
+      ],
+      "reasoning": "Both claims report BD1-preferring selectivity for the same property but give different numeric ratios (~50-fold derived from BD1/BD2 IC50s using AlphaScreen/TR\u2011FRET (and consistent with ITC) vs 85\u2011fold from broader selectivity profiling in the Discussion). The numeric discrepancy is plausibly explained by different assay/measurement contexts rather than a direct contradiction.",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": true,
+      "recommended_followup_queries": [
+        "NVX-0228 BD1 BD2 selectivity 85-fold assay methods",
+        "NVX-0228 BD1 BD2 IC50 AlphaScreen TR-FRET values",
+        "NVX-0228 selectivity profiling methods 85-fold"
+      ]
+    },
+    {
+      "conflict_id": "conflict::bd1_bd2_selectivity_ratio::methodological_variation",
+      "property_name": "bd1/bd2 selectivity ratio",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-3"
+      ],
+      "reasoning": "Both claims report BD1/BD2 selectivity but from different assay/measurement contexts: claim 1 derives ~50-fold from ITC Kd values (domain binding: 2.3 nM vs 115 nM), while claim 2 reports ~85-fold from TR-FRET IC50s measured with full-length BRD4 (8.5 nM vs 722 nM). Kd versus IC50 and differing assay constructs/methods can produce systematically different numeric selectivity estimates, so the discrepancy is best explained by methodological variation.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::family::potency_family_brd4_bd1::methodological_variation",
+      "property_name": "potency family (brd4-bd1)",
+      "comparison_scope": "family",
+      "comparison_key": "potency::brd4-bd1",
+      "status": "methodological_variation",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-1",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3::claim-1"
+      ],
+      "reasoning": "All claims report BRD4-BD1 potency but use different measurement types and assay/construct contexts: several IC50s from AlphaScreen/TR-FRET/biochemical assays (8.5\u201315.3 nM) and an ITC-derived Kd of 2.3 nM; some use full-length protein while others note truncated constructs or different reagent/source (clinical supply vs free base). The numeric spread and the presence of a Kd versus IC50s are best explained by methodological differences rather than true contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::family::potency_family_brd4_bd2::incomparable_measurement",
+      "property_name": "potency family (brd4-bd2)",
+      "comparison_scope": "family",
+      "comparison_key": "potency::brd4-bd2",
+      "status": "incomparable_measurement",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-2",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-2",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-2"
+      ],
+      "reasoning": "Two claims report IC50s for BRD4-BD2 (600 nM, 722 nM) measured in biochemical assays (AlphaScreen/TR-FRET/validated TR-FRET) and are broadly consistent with each other, but the other claim reports a Kd (115 nM) from ITC. Kd (binding affinity) and IC50 (functional potency) are different measurement types and not directly comparable within this family-level comparison.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "top_papers": [
+    {
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "summary_id": "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "dense_score": 0.5997493863105774,
+      "lexical_score": 1.0,
+      "final_score": 0.6998120546340942,
+      "score": 0.6998120546340942
+    },
+    {
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "summary_id": "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "dense_score": 0.569119930267334,
+      "lexical_score": 1.0,
+      "final_score": 0.6768399477005005,
+      "score": 0.6768399477005005
+    },
+    {
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "summary_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "dense_score": 0.550934910774231,
+      "lexical_score": 1.0,
+      "final_score": 0.6632012128829956,
+      "score": 0.6632012128829956
+    },
+    {
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "summary_id": "NVX-0228_Updated_Phase1_Results_2025::summary",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "dense_score": 0.5453715920448303,
+      "lexical_score": 1.0,
+      "final_score": 0.6590287089347839,
+      "score": 0.6590287089347839
+    }
+  ],
+  "top_chunks": [
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Selectivity",
+      "page": 5,
+      "chunk_type": "text",
+      "dense_score": 0.7142966389656067,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7428631514310837,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BD1",
+        "focus:BD2",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Selectivity profiling demonstrated that NVX-0228 is BD1-selective with approximately 50-fold selectivity over BD2 (BD1 IC50 = 12 nM; BD2 IC50 = 600 nM). This selectivity profile was consistent across orthogonal assay formats including AlphaScreen, TR-FRET, and isothermal titration calorimetry (ITC)."
+    },
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Results - Biophysical Characterization",
+      "page": 6,
+      "chunk_type": "text",
+      "dense_score": 0.683552622795105,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7259539425373078,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "focus:BD2",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Isothermal titration calorimetry (ITC) measurements confirmed tight binding of NVX-0228 to BRD4-BD1 with a Kd of 2.3 nM (\u0394H = -12.4 kcal/mol, -T\u0394S = 0.6 kcal/mol), indicating an enthalpically-driven interaction consistent with the extensive hydrogen bonding network observed in the crystal structure."
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Results - Biochemical Characterization",
+      "page": 3,
+      "chunk_type": "text",
+      "dense_score": 0.6591614484786987,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7125387966632843,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "focus:BD2",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Biochemical potency was reassessed using a validated TR-FRET assay with full-length BRD4 protein. Under these optimized conditions, NVX-0228 demonstrated an IC50 of 8.5 nM (95% CI: 6.2-11.7 nM) against BRD4-BD1, with selectivity of approximately 85-fold over BD2 (BD2 IC50 = 722 nM). The potency was "
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Compound Design and SAR",
+      "page": 3,
+      "chunk_type": "text",
+      "dense_score": 0.6508293747901917,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7079561561346055,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "NVX-0228 was designed as a competitive inhibitor that binds directly to the acetyl-lysine recognition pocket of the BD1 bromodomain of BRD4. Structure-activity relationship (SAR) studies guided optimization from an initial hit compound (IC50 = 340 nM) through iterative medicinal chemistry to the fin"
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.6485992670059204,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7067295968532563,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Our comprehensive preclinical characterization of NVX-0228 supports its continued clinical development as an oral BRD4-BD1 selective inhibitor. The favorable PK profile, with a half-life of 6.2 hours and 68% bioavailability, is consistent with twice-daily oral dosing. The refined IC50 of 8.5 nM, det"
+    },
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.6392925381660461,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7016108959913254,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BD1",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Our structural data fundamentally revise the understanding of NVX-0228's mechanism of action. Rather than a competitive inhibitor of acetyl-lysine binding as previously assumed, NVX-0228 functions as an allosteric modulator that induces conformational change in BD1. This distinction has important im"
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Abstract",
+      "page": 0,
+      "chunk_type": "text",
+      "dense_score": 0.6495814323425293,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 0.9,
+      "final_score": 0.6972697877883912,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "NVX-0228 is a selective BRD4-BD1 inhibitor in clinical development for hematologic and solid tumor malignancies. We report updated results from the Phase I dose-escalation and expansion study (NCT05123456). In an expanded patient population (n=85), NVX-0228 demonstrated an IC50 of 10.2 nM against BR"
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-8",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Discussion",
+      "page": 13,
+      "chunk_type": "text",
+      "dense_score": 0.6002187728881836,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.680120325088501,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "These updated results from the Phase I study of NVX-0228 confirm the compound's favorable therapeutic profile in hematologic malignancies, particularly AML, while providing the first evidence of activity in selected solid tumors. The thrombocytopenia rate of 22% (5% Grade 3-4) in this expanded datas"
+    },
+    {
+      "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "section": "Results - Biochemical Comparison",
+      "page": 4,
+      "chunk_type": "text",
+      "dense_score": 0.6753125190734863,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7214218854904175,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-0227",
+        "penalty:NVX-0229",
+        "penalty:NVX-248"
+      ],
+      "content_preview": "Biochemical characterization was performed using a unified AlphaScreen assay platform with recombinant full-length BRD4 protein expressed in Sf9 cells. NVX-0228 yielded an IC50 of 15.3 nM (95% CI: 12.1-19.3 nM) against BRD4-BD1 in this standardized assay. We note that the molecular weight of NVX-022"
+    }
+  ],
+  "trace_artifact": "trace.json",
+  "trace_summary": {
+    "event_count": 9,
+    "steps": [
+      "query_received",
+      "query_planned",
+      "papers_ranked",
+      "chunks_selected_initial",
+      "claims_extracted",
+      "conflicts_grouped",
+      "adaptive_retrieval_started",
+      "chunks_selected_followup",
+      "final_synthesis_generated"
+    ],
+    "skipped_steps": [],
+    "models_used": [
+      "gpt-5-mini-2025-08-07",
+      "text-embedding-3-small"
+    ]
+  },
+  "answer_summary": {
+    "short_answer": "IC50 (BRD4\u2011BD1) reported between ~8.5\u201315.3 nM across assays; best biochemical estimate 8.5 nM (95% CI 6.2\u201311.7 nM) from a validated TR\u2011FRET with full\u2011length BRD4. Kd (BRD4\u2011BD1) = 2.3 nM (ITC). BD1/BD2 selectivity \u2248 50\u201385-fold (BD2 IC50 \u2248 600\u2013722 nM; BD2 Kd = 115 nM).",
+    "answer_artifact": "query_answer.json",
+    "markdown_artifact": "query_answer.md",
+    "citation_count": 8,
+    "synthesis_model": "gpt-5-mini-2025-08-07"
+  }
+}

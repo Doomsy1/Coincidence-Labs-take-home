@@ -1,0 +1,179 @@
+[
+  {
+    "event_type": "pipeline_step",
+    "step": "query_received",
+    "timestamp": "2026-03-13T18:30:05.960273Z",
+    "inputs": {
+      "query": "What is the mechanism of action of NVX-0228?",
+      "top_papers": 4,
+      "top_chunks": 8
+    },
+    "outputs": {
+      "status": "received"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "query_planned",
+    "timestamp": "2026-03-13T18:30:26.301659Z",
+    "inputs": {
+      "query": "What is the mechanism of action of NVX-0228?"
+    },
+    "outputs": {
+      "category": "mechanism",
+      "must_have_properties": [
+        "mechanism of action",
+        "binding mode",
+        "target",
+        "binding site",
+        "structural evidence",
+        "downstream effects"
+      ],
+      "expected_units": [],
+      "preferred_sections": [
+        "Abstract",
+        "Results",
+        "Discussion"
+      ],
+      "follow_up_terms": [
+        "MOA",
+        "mode of action",
+        "binding assay",
+        "co-crystal",
+        "crystallography",
+        "cryo-EM",
+        "X-ray structure",
+        "allosteric",
+        "orthosteric",
+        "agonist",
+        "antagonist",
+        "inhibitor",
+        "binds to",
+        "targets"
+      ],
+      "comparison_rules": [
+        "direct_conflict: same context, contradictory claim",
+        "methodological_variation: biochemical vs cellular assays may report different or indirect mechanisms",
+        "different_population: species differences (human vs animal) may explain discrepant effects",
+        "structural_evidence_preferential: high-resolution structural data (co-crystal/cryo-EM) takes precedence over indirect functional assays when available"
+      ],
+      "retrieval_queries": [
+        "What is the mechanism of action of NVX-0228?",
+        "NVX-0228 mechanism of action",
+        "NVX-0228 binding mode",
+        "NVX-0228 target",
+        "NVX-0228 binding site",
+        "NVX-0228 structural evidence",
+        "NVX-0228 downstream effects",
+        "NVX-0228 MOA",
+        "NVX-0228 mode of action",
+        "NVX-0228 binding assay",
+        "NVX-0228 co-crystal",
+        "NVX-0228 crystallography",
+        "NVX-0228 cryo-EM",
+        "NVX-0228 X-ray structure",
+        "NVX-0228 allosteric",
+        "NVX-0228 orthosteric",
+        "NVX-0228 agonist",
+        "NVX-0228 antagonist",
+        "NVX-0228 inhibitor",
+        "NVX-0228 binds to",
+        "NVX-0228 targets"
+      ],
+      "retrieval_query_count": 21,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 20339
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "papers_ranked",
+    "timestamp": "2026-03-13T18:30:26.717938Z",
+    "inputs": {
+      "retrieval_queries": [
+        "What is the mechanism of action of NVX-0228?",
+        "NVX-0228 mechanism of action",
+        "NVX-0228 binding mode",
+        "NVX-0228 target",
+        "NVX-0228 binding site",
+        "NVX-0228 structural evidence",
+        "NVX-0228 downstream effects",
+        "NVX-0228 MOA",
+        "NVX-0228 mode of action",
+        "NVX-0228 binding assay",
+        "NVX-0228 co-crystal",
+        "NVX-0228 crystallography",
+        "NVX-0228 cryo-EM",
+        "NVX-0228 X-ray structure",
+        "NVX-0228 allosteric",
+        "NVX-0228 orthosteric",
+        "NVX-0228 agonist",
+        "NVX-0228 antagonist",
+        "NVX-0228 inhibitor",
+        "NVX-0228 binds to",
+        "NVX-0228 targets"
+      ],
+      "retrieval_query_count": 21,
+      "top_papers_requested": 4
+    },
+    "outputs": {
+      "top_paper_count": 4,
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_paper_scores": [
+        0.7139891386032104,
+        0.713563859462738,
+        0.7077909708023071,
+        0.6995195746421814
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "selected_summary_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+        "NVX-0228_Updated_Phase1_Results_2025::summary",
+        "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::summary"
+      ],
+      "_model": "text-embedding-3-small"
+    },
+    "latency_ms": 414
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_initial",
+    "timestamp": "2026-03-13T18:30:26.771830Z",
+    "inputs": {
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_chunks_requested": 8
+    },
+    "outputs": {
+      "selected_chunk_count": 8,
+      "selected_chunk_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-1"
+      ],
+      "selected_chunk_paper_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ]
+    },
+    "latency_ms": 50
+  }
+]

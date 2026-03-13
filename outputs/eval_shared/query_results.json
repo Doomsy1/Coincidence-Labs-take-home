@@ -1,0 +1,352 @@
+{
+  "query": "What resistance mechanisms have been identified?",
+  "query_plan": {
+    "category": "resistance",
+    "must_have_properties": [
+      "resistance mechanism",
+      "mutation",
+      "amplification",
+      "gene expression",
+      "phenotypic change",
+      "cross-resistance",
+      "prevalence"
+    ],
+    "expected_units": [
+      "%",
+      "cases",
+      "fold-change",
+      "mutant allele frequency"
+    ],
+    "preferred_sections": [
+      "Results",
+      "Discussion",
+      "Abstract"
+    ],
+    "follow_up_terms": [
+      "acquired resistance",
+      "intrinsic resistance",
+      "secondary mutation",
+      "gatekeeper mutation",
+      "bypass signaling",
+      "gene amplification",
+      "drug efflux",
+      "ABCB1",
+      "EMT",
+      "histologic transformation",
+      "lineage switch",
+      "cross-resistance"
+    ],
+    "comparison_rules": [
+      "same mechanism with contradictory presence in same cohort -> direct_conflict",
+      "different reported prevalence for same mechanism -> methodological_variation if assay/cohort differs; temporal_update if later/larger dataset",
+      "cell-line or in vitro reports vs patient-sample reports -> different_population",
+      "mutation-based measures vs expression-based measures -> incomparable_measurement",
+      "reports of cross-resistance vs mono-resistance should be evaluated as methodological_variation if tested with different drugs/panels"
+    ],
+    "focus_entities": [
+      "drug",
+      "target",
+      "disease",
+      "mutation"
+    ],
+    "disallowed_targets": [
+      "toxicity",
+      "PK",
+      "ADME",
+      "efficacy endpoints"
+    ],
+    "adaptive_query_templates": [
+      "acquired resistance AND {drug} AND mutation",
+      "{drug} AND amplification AND prevalence AND {disease}",
+      "{drug} AND \"cross-resistance\" AND {other_drug}",
+      "{mechanism_term} AND patient sample AND cohort size",
+      "{drug} AND \"histologic transformation\" OR \"lineage switch\"",
+      "drug resistance mechanism",
+      "drug pathway compensation"
+    ]
+  },
+  "retrieval_queries": [
+    "What resistance mechanisms have been identified?",
+    "resistance mechanism",
+    "mutation",
+    "amplification",
+    "gene expression",
+    "phenotypic change",
+    "cross-resistance",
+    "prevalence",
+    "acquired resistance",
+    "intrinsic resistance",
+    "secondary mutation",
+    "gatekeeper mutation",
+    "bypass signaling",
+    "gene amplification",
+    "drug efflux",
+    "ABCB1",
+    "EMT",
+    "histologic transformation",
+    "lineage switch"
+  ],
+  "scoring_weights": {
+    "dense": 0.65,
+    "lexical": 0.25,
+    "section_prior": 0.1
+  },
+  "selection_policy": {
+    "top_papers": 4,
+    "max_chunks_per_paper": 2,
+    "min_distinct_papers": 3,
+    "followup_chunks": []
+  },
+  "claim_summary": {
+    "claim_count": 20,
+    "raw_claim_count": 20,
+    "dropped_claim_count": 0,
+    "claims_by_type": {
+      "resistance_mechanism": 12,
+      "mechanism": 1,
+      "other": 7
+    },
+    "claims_by_paper": {
+      "NVX-0228_Updated_Phase1_Results_2025": 5,
+      "BRD4_Inhibitors_Hematologic_Comparative_2024": 5,
+      "NVX-0228_Structural_Basis_Selectivity_2023": 3,
+      "NVX-0228_Novel_BRD4_Inhibitor_2023": 7
+    },
+    "claims_artifact": "query_claims.json"
+  },
+  "conflict_summary": {
+    "conflict_count": 0,
+    "statuses": {},
+    "followup_triggered": false,
+    "followup_added_chunk_count": 0,
+    "conflicts_artifact": "query_conflicts.json"
+  },
+  "singleton_summary": {
+    "singleton_count": 20,
+    "singletons_artifact": "query_singletons.json"
+  },
+  "conflicts": [],
+  "top_papers": [
+    {
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "summary_id": "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "dense_score": 0.3495948314666748,
+      "lexical_score": 1.0,
+      "final_score": 0.5121961236000061,
+      "score": 0.5121961236000061
+    },
+    {
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "summary_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::summary",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "dense_score": 0.333389014005661,
+      "lexical_score": 1.0,
+      "final_score": 0.5000417232513428,
+      "score": 0.5000417232513428
+    },
+    {
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "summary_id": "NVX-0228_Updated_Phase1_Results_2025::summary",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "dense_score": 0.32000139355659485,
+      "lexical_score": 1.0,
+      "final_score": 0.49000105261802673,
+      "score": 0.49000105261802673
+    },
+    {
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "summary_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "dense_score": 0.3144782781600952,
+      "lexical_score": 0.5,
+      "final_score": 0.3608587086200714,
+      "score": 0.3608587086200714
+    }
+  ],
+  "top_chunks": [
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Results - Resistance Mechanisms",
+      "page": 9,
+      "chunk_type": "text",
+      "dense_score": 0.5327811241149902,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 0.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 1.0,
+      "final_score": 0.7430296182632447,
+      "match_explanations": [],
+      "content_preview": "Correlative biomarker analyses were performed on paired biopsies from 22 patients. Among 8 patients with acquired resistance (defined as initial response followed by progression), CK2-mediated phosphorylation of BRD4 was identified in 3 patients (37.5%), consistent with the S492/S498 phosphorylation"
+    },
+    {
+      "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "section": "Results - Resistance Mechanisms",
+      "page": 11,
+      "chunk_type": "text",
+      "dense_score": 0.4959450960159302,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 0.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 1.0,
+      "final_score": 0.7227698028087617,
+      "match_explanations": [],
+      "content_preview": "Analysis of paired baseline and progression biopsies from 14 patients who initially responded to NVX-0228 but subsequently progressed revealed acquired resistance mechanisms. The most common mechanism was BRD4 phosphorylation at serine residues S492 and S498, detected in 9/14 (64%) of progression sa"
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Discussion",
+      "page": 14,
+      "chunk_type": "text",
+      "dense_score": 0.4116833806037903,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 0.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 1.0,
+      "final_score": 0.6764258593320847,
+      "match_explanations": [],
+      "content_preview": "Several important questions remain regarding NVX-0228's mechanism and optimal clinical use. First, the debate regarding competitive versus allosteric mechanism of action (Kim et al., Nat Struct Mol Biol, 2023 vs. Chen et al., J Med Chem, 2023) has implications for resistance prediction and combinati"
+    },
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.36449792981147766,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 0.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 1.0,
+      "final_score": 0.6504738613963128,
+      "match_explanations": [],
+      "content_preview": "Our structural data fundamentally revise the understanding of NVX-0228's mechanism of action. Rather than a competitive inhibitor of acetyl-lysine binding as previously assumed, NVX-0228 functions as an allosteric modulator that induces conformational change in BD1. This distinction has important im"
+    },
+    {
+      "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "section": "Discussion",
+      "page": 15,
+      "chunk_type": "text",
+      "dense_score": 0.3453872799873352,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 0.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.5399630039930344,
+      "match_explanations": [
+        "penalty:efficacy endpoints"
+      ],
+      "content_preview": "Our comparative study provides several important insights for the clinical development of BRD4 inhibitors in hematologic malignancies. First, NVX-0228 demonstrated a favorable balance of efficacy and tolerability compared to OTX-015 and PLX-2853. The ORR of 38% in DLBCL and 40% in AML, combined with"
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Abstract",
+      "page": 0,
+      "chunk_type": "text",
+      "dense_score": 0.2999022305011749,
+      "lexical_score": 0.5,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 0.8,
+      "final_score": 0.49494622677564626,
+      "match_explanations": [
+        "focus:drug"
+      ],
+      "content_preview": "NVX-0228 is a novel small-molecule inhibitor of bromodomain-containing protein 4 (BRD4) that demonstrates potent antitumor activity across multiple hematologic and solid tumor models. In this study, we report the discovery, optimization, and preclinical characterization of NVX-0228 as a selective BR"
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Clinical Efficacy",
+      "page": 8,
+      "chunk_type": "table",
+      "dense_score": 0.29111963510513306,
+      "lexical_score": 0.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.0,
+      "section_prior_score": 1.0,
+      "final_score": 0.41011579930782316,
+      "match_explanations": [
+        "focus:disease"
+      ],
+      "content_preview": "Table 2. Clinical Response Data from Phase I Trial NCT05123456\n\nTumor Type | N | PR | SD | PD | ORR\nAML | 12 | 4 | 5 | 3 | 33%\nDLBCL | 10 | 2 | 4 | 4 | 20%\nMM | 8 | 1 | 3 | 4 | 12.5%\nNHL-other | 6 | 0 | 3 | 3 | 0%\nMDS | 5 | 1 | 2 | 2 | 20%\nCML | 4 | 0 | 2 | 2 | 0%\nALL | 3 | 0 | 1 | 2 | 0%\n\nPR = part"
+    },
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Introduction",
+      "page": 1,
+      "chunk_type": "text",
+      "dense_score": 0.3755793273448944,
+      "lexical_score": 0.2,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 0.4,
+      "final_score": 0.33656863003969195,
+      "match_explanations": [
+        "focus:target",
+        "penalty:efficacy endpoints"
+      ],
+      "content_preview": "BET bromodomain proteins each contain two tandem bromodomains (BD1 and BD2) that share approximately 75% sequence identity in their acetyl-lysine binding pockets. Developing BD1-selective inhibitors has been a major goal in the field, as selective inhibition may reduce on-target toxicities associate"
+    }
+  ],
+  "trace_artifact": "trace.json",
+  "trace_summary": {
+    "event_count": 9,
+    "steps": [
+      "query_received",
+      "query_planned",
+      "papers_ranked",
+      "chunks_selected_initial",
+      "claims_extracted",
+      "conflicts_grouped",
+      "adaptive_retrieval_skipped",
+      "chunks_selected_followup",
+      "final_synthesis_generated"
+    ],
+    "skipped_steps": [
+      "adaptive_retrieval_skipped",
+      "chunks_selected_followup"
+    ],
+    "models_used": [
+      "gpt-5-mini-2025-08-07",
+      "text-embedding-3-small"
+    ]
+  },
+  "answer_summary": {
+    "short_answer": "Multiple mechanisms have been identified: CK2-mediated BRD4 phosphorylation at S492/S498 (observed in 3/8 acquired-resistance patients in the NVX-0228 Phase I expansion and 9/14 progression samples in a comparative study), BRD4 expression downregulation (2/8), BRD2/BRD3-mediated compensation/alternative enhancer activation (2/8), SPOP mutations (3/14), MYC amplification (2/14), structural vulnerability to alterations in BD1 ZA/BC loop regions, and cases with no identifiable mechanism.",
+    "answer_artifact": "query_answer.json",
+    "markdown_artifact": "query_answer.md",
+    "citation_count": 5,
+    "synthesis_model": "gpt-5-mini-2025-08-07"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "query": "What is the IC50 of NVX-0228?",
+  "classification_model": "gpt-5-mini-2025-08-07",
+  "conflicts": [
+    {
+      "conflict_id": "conflict::ic50_brd4_bd1::methodological_variation",
+      "property_name": "ic50 (brd4-bd1)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3::claim-1"
+      ],
+      "reasoning": "All six claims report IC50 for BRD4-BD1 but give different numeric values (range ~8.5\u201315.3 nM). The reports differ in assay platform and context (TR\u2011FRET with full\u2011length protein, AlphaScreen, optimized biochemical assay, SAR assay unspecified, validated central lab in a Phase I cohort, recombinant full\u2011length BRD4 from Sf9), and some note construct/assay-related differences. These methodological differences plausibly explain the numeric variation rather than true contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::ic50_brd4_bd2::methodological_variation",
+      "property_name": "ic50 (brd4-bd2)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-2",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-2"
+      ],
+      "reasoning": "Both claims report IC50 for BRD4-BD2 with similar magnitudes (600 nM vs 722 nM) and both involve TR-FRET, but Claim 2 specifies a validated TR-FRET using full-length BRD4 and a sample size of 3 while Claim 1 reports selectivity profiling and consistency across AlphaScreen, TR-FRET, and ITC without specifying construct. The small numeric difference is plausibly due to methodological/construct differences rather than true disagreement.",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": true,
+      "recommended_followup_queries": [
+        "NVX-0228 BRD4-BD2 IC50 assay construct",
+        "NVX-0228 TR-FRET full-length BRD4 IC50 600 nM 722 nM",
+        "NVX-0228 selectivity profiling AlphaScreen TR-FRET ITC BRD4-BD2 methods"
+      ]
+    },
+    {
+      "conflict_id": "conflict::bd1_bd2_selectivity_ratio_brd4::methodological_variation",
+      "property_name": "bd1/bd2 selectivity ratio (brd4)",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-2"
+      ],
+      "reasoning": "Both claims report BD1-preferring selectivity for the same property but give different numeric ratios (~50-fold derived from BD1/BD2 IC50s using AlphaScreen/TR\u2011FRET (and consistent with ITC) vs 85\u2011fold from broader selectivity profiling in the Discussion). The numeric discrepancy is plausibly explained by different assay/measurement contexts rather than a direct contradiction.",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": true,
+      "recommended_followup_queries": [
+        "NVX-0228 BD1 BD2 selectivity 85-fold assay methods",
+        "NVX-0228 BD1 BD2 IC50 AlphaScreen TR-FRET values",
+        "NVX-0228 selectivity profiling methods 85-fold"
+      ]
+    },
+    {
+      "conflict_id": "conflict::bd1_bd2_selectivity_ratio::methodological_variation",
+      "property_name": "bd1/bd2 selectivity ratio",
+      "comparison_scope": "property",
+      "comparison_key": null,
+      "status": "methodological_variation",
+      "participating_papers": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-3"
+      ],
+      "reasoning": "Both claims report BD1/BD2 selectivity but from different assay/measurement contexts: claim 1 derives ~50-fold from ITC Kd values (domain binding: 2.3 nM vs 115 nM), while claim 2 reports ~85-fold from TR-FRET IC50s measured with full-length BRD4 (8.5 nM vs 722 nM). Kd versus IC50 and differing assay constructs/methods can produce systematically different numeric selectivity estimates, so the discrepancy is best explained by methodological variation.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::family::potency_family_brd4_bd1::methodological_variation",
+      "property_name": "potency family (brd4-bd1)",
+      "comparison_scope": "family",
+      "comparison_key": "potency::brd4-bd1",
+      "status": "methodological_variation",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-1",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3::claim-1"
+      ],
+      "reasoning": "All claims report BRD4-BD1 potency but use different measurement types and assay/construct contexts: several IC50s from AlphaScreen/TR-FRET/biochemical assays (8.5\u201315.3 nM) and an ITC-derived Kd of 2.3 nM; some use full-length protein while others note truncated constructs or different reagent/source (clinical supply vs free base). The numeric spread and the presence of a Kd versus IC50s are best explained by methodological differences rather than true contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::family::potency_family_brd4_bd2::incomparable_measurement",
+      "property_name": "potency family (brd4-bd2)",
+      "comparison_scope": "family",
+      "comparison_key": "potency::brd4-bd2",
+      "status": "incomparable_measurement",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4::claim-2",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5::claim-2",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-2"
+      ],
+      "reasoning": "Two claims report IC50s for BRD4-BD2 (600 nM, 722 nM) measured in biochemical assays (AlphaScreen/TR-FRET/validated TR-FRET) and are broadly consistent with each other, but the other claim reports a Kd (115 nM) from ITC. Kd (binding affinity) and IC50 (functional potency) are different measurement types and not directly comparable within this family-level comparison.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "conflict_count": 6
+}

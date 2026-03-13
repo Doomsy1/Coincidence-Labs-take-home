@@ -1,0 +1,105 @@
+{
+  "query": "What resistance mechanisms have been identified?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::resistance_mechanism_brd4_expression_downregulation_prevalence::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-2",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-2",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "2/8 (25%)"
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_brd2_brd3_compensation_prevalence_alternative_enhancer_pathway_activation::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-3",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-3",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "2/8 (25%)"
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_no_identifiable_resistance_mechanism_prevalence::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-4",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-4",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "1/8 (12.5%)"
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_spop_mutation_prevalence::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-4",
+      "property_name": "Resistance mechanism",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-4",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "3/14 (21%) in progression samples"
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_myc_amplification_prevalence::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-5",
+      "property_name": "Resistance mechanism",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-5",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "2/14 (14%) in progression samples; independent of BRD4"
+    },
+    {
+      "singleton_id": "singleton::resistance_phosphorylation_prevalence_brd4::NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "property_name": "BRD4 phosphorylation prevalence",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "value_text": "Identification of CK2-mediated BRD4 phosphorylation as a resistance mechanism"
+    },
+    {
+      "singleton_id": "singleton::binding_mode_competitive_vs_allosteric::NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-2",
+      "property_name": "Binding mode (COMPETITIVE-VS-ALLOSTERIC)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-2",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "value_text": "Debate over competitive versus allosteric mechanism has implications for resistance prediction and combination strategies"
+    },
+    {
+      "singleton_id": "singleton::binding_mode_brd4_bd1::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-1",
+      "property_name": "Binding mode (BRD4-BD1)",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-1",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "NVX-0228 functions as an allosteric modulator that induces conformational change in BD1."
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_resistance_via_acetyl_lysine_pocket_mutations_bd1::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-2",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-2",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "Competitive inhibitors can be overcome by mutations in the acetyl-lysine pocket."
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_allosteric_inhibitors_resistance_to_acetyl_lysine_pocket_mutations_bd1::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-3",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-3",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "Allosteric inhibitors may be resistant to acetyl-lysine pocket mutations."
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_resistance_via_za_and_bc_loop_alterations_bd1::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-4",
+      "property_name": "Resistance mechanism",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-4",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "Allosteric inhibitors may be vulnerable to alterations in the ZA and BC loop regions."
+    }
+  ],
+  "singleton_count": 11
+}

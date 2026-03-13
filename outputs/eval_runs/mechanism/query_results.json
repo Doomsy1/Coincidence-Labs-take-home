@@ -1,0 +1,423 @@
+{
+  "query": "What is the mechanism of action of NVX-0228?",
+  "query_plan": {
+    "category": "mechanism",
+    "must_have_properties": [
+      "mechanism_of_action",
+      "binding_mode",
+      "target",
+      "domain",
+      "structural_evidence"
+    ],
+    "expected_units": [],
+    "preferred_sections": [
+      "Results",
+      "Discussion",
+      "Abstract"
+    ],
+    "follow_up_terms": [
+      "MOA",
+      "mode of action",
+      "binding site",
+      "orthosteric",
+      "allosteric",
+      "co-crystal",
+      "cryo-EM",
+      "binding assay",
+      "target engagement"
+    ],
+    "comparison_rules": [
+      "direct_conflict: identical assay/biological context with contradictory claims about target or binding site",
+      "methodological_variation: same mechanistic property from different assay types (biochemical vs cell-based vs structural) should be treated as methodological_variation",
+      "structural_evidence supersedes biochemical_only when high-resolution binding site (co-crystal/cryo-EM) is available",
+      "different_population: mechanistic claims from different species/cell types are different_population and may not be generalizable",
+      "claims without primary binding data are lower confidence than claims supported by direct binding or structural data"
+    ],
+    "focus_entities": [
+      "NVX-0228",
+      "BRD4",
+      "BD1"
+    ],
+    "disallowed_targets": [
+      "NVX-CoV2373",
+      "Novavax",
+      "other NVX-series",
+      "CYP3A4"
+    ],
+    "adaptive_query_templates": [
+      "\"NVX-0228\" AND (\"mechanism of action\" OR MOA OR \"mode of action\" OR target)",
+      "\"NVX-0228\" AND (\"binding site\" OR \"binding mode\" OR co-crystal OR \"cryo-EM\" OR structure)",
+      "\"NVX-0228\" AND (inhibitor OR antagonist OR agonist OR \"target engagement\" OR \"binding assay\")",
+      "NVX-0228 binding mode",
+      "NVX-0228 allosteric",
+      "NVX-0228 co-crystal structure"
+    ]
+  },
+  "retrieval_queries": [
+    "What is the mechanism of action of NVX-0228?",
+    "NVX-0228 mechanism_of_action",
+    "NVX-0228 binding_mode",
+    "NVX-0228 target",
+    "NVX-0228 domain",
+    "NVX-0228 structural_evidence",
+    "NVX-0228 MOA",
+    "NVX-0228 mode of action",
+    "NVX-0228 binding site",
+    "NVX-0228 orthosteric",
+    "NVX-0228 allosteric",
+    "NVX-0228 co-crystal",
+    "NVX-0228 cryo-EM",
+    "NVX-0228 binding assay",
+    "NVX-0228 target engagement"
+  ],
+  "scoring_weights": {
+    "dense": 0.65,
+    "lexical": 0.25,
+    "section_prior": 0.1
+  },
+  "selection_policy": {
+    "top_papers": 4,
+    "max_chunks_per_paper": 2,
+    "min_distinct_papers": 3,
+    "followup_chunks": []
+  },
+  "claim_summary": {
+    "claim_count": 18,
+    "raw_claim_count": 24,
+    "dropped_claim_count": 6,
+    "claims_by_type": {
+      "mechanism": 18
+    },
+    "claims_by_paper": {
+      "NVX-0228_Structural_Basis_Selectivity_2023": 8,
+      "NVX-0228_Updated_Phase1_Results_2025": 3,
+      "NVX-0228_Novel_BRD4_Inhibitor_2023": 5,
+      "NVX-0228_Pharmacokinetic_Profile_2024": 2
+    },
+    "claims_artifact": "query_claims.json"
+  },
+  "conflict_summary": {
+    "conflict_count": 2,
+    "statuses": {
+      "direct_conflict": 1,
+      "complementary_evidence": 1
+    },
+    "followup_triggered": true,
+    "followup_added_chunk_count": 0,
+    "conflicts_artifact": "query_conflicts.json"
+  },
+  "singleton_summary": {
+    "singleton_count": 4,
+    "singletons_artifact": "query_singletons.json"
+  },
+  "conflicts": [
+    {
+      "conflict_id": "conflict::binding_mode_brd4_bd1::direct_conflict",
+      "property_name": "Binding mode (BRD4-BD1)",
+      "grouping_key": "binding_mode::brd4-bd1",
+      "comparison_scope": "property",
+      "comparison_key": "binding_mode::brd4-bd1",
+      "status": "direct_conflict",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-2",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-1",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-2",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-3",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-4",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-5",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3::claim-4",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-2"
+      ],
+      "reasoning": "Several claims explicitly assert mutually exclusive binding modes for NVX-0228 at BRD4-BD1: claims 1, 2, and 8 state a competitive mechanism occupying the acetyl-lysine pocket (claim 2 cites co-crystallography), whereas claims 3, 4, and 5 report structural data supporting an allosteric mechanism and explicitly state it is not a competitive inhibitor. Other claims (9\u201312,10,11,12) describe BD1-selective inhibition or report IC50s but do not resolve the site/mechanism. These directly contradictory mechanistic assertions in the same measurement context constitute a direct conflict.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::binding_site_brd4_bd1::complementary_evidence",
+      "property_name": "Binding site (BRD4-BD1)",
+      "grouping_key": "binding_site::brd4-bd1",
+      "comparison_scope": "property",
+      "comparison_key": "binding_site::brd4-bd1",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-3",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-2"
+      ],
+      "reasoning": "Both claims describe the same BRD4-BD1 binding site from the same paper and are consistent: the co-crystal shows specific interactions (H-bond to Asn140 and conserved water network) that mechanistically explain targeting of the acetyl-lysine pocket. One statement gives detailed structural contacts while the other gives the broader pocket target.",
+      "resolution_confidence": 0.95,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "top_papers": [
+    {
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "summary_id": "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "dense_score": 0.6186212301254272,
+      "lexical_score": 1.0,
+      "final_score": 0.713965892791748,
+      "score": 0.713965892791748
+    },
+    {
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "summary_id": "NVX-0228_Updated_Phase1_Results_2025::summary",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "dense_score": 0.6180384755134583,
+      "lexical_score": 1.0,
+      "final_score": 0.7135288715362549,
+      "score": 0.7135288715362549
+    },
+    {
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "summary_id": "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "dense_score": 0.6103835105895996,
+      "lexical_score": 1.0,
+      "final_score": 0.7077876329421997,
+      "score": 0.7077876329421997
+    },
+    {
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "summary_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "dense_score": 0.5993174314498901,
+      "lexical_score": 1.0,
+      "final_score": 0.6994880437850952,
+      "score": 0.6994880437850952
+    }
+  ],
+  "top_chunks": [
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Discussion",
+      "page": 9,
+      "chunk_type": "text",
+      "dense_score": 0.6965705156326294,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.5,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7331137835979462,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "Comparison of the NVX-0228 binding pose with those of established BET inhibitors highlights the unique nature of this interaction. While JQ1 (PDB: 3MXF), I-BET762 (PDB: 3P5O), and OTX-015 all bind within the acetyl-lysine pocket with the triazole ring mimicking the acetyl-lysine moiety, NVX-0228 is "
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Discussion",
+      "page": 14,
+      "chunk_type": "text",
+      "dense_score": 0.686409056186676,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7275249809026719,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "Several important questions remain regarding NVX-0228's mechanism and optimal clinical use. First, the debate regarding competitive versus allosteric mechanism of action (Kim et al., Nat Struct Mol Biol, 2023 vs. Chen et al., J Med Chem, 2023) has implications for resistance prediction and combinati"
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Compound Design and SAR",
+      "page": 3,
+      "chunk_type": "text",
+      "dense_score": 0.6850508451461792,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7267779648303986,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "NVX-0228 was designed as a competitive inhibitor that binds directly to the acetyl-lysine recognition pocket of the BD1 bromodomain of BRD4. Structure-activity relationship (SAR) studies guided optimization from an initial hit compound (IC50 = 340 nM) through iterative medicinal chemistry to the fin"
+    },
+    {
+      "chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "paper_title": "Structural Basis of NVX-0228 Selectivity for BRD4",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.6825276613235474,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7253902137279511,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "Our structural data fundamentally revise the understanding of NVX-0228's mechanism of action. Rather than a competitive inhibitor of acetyl-lysine binding as previously assumed, NVX-0228 functions as an allosteric modulator that induces conformational change in BD1. This distinction has important im"
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Discussion",
+      "page": 12,
+      "chunk_type": "text",
+      "dense_score": 0.6292738914489746,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.6961006402969361,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "In summary, NVX-0228 represents a first-in-class BD1-selective BRD4 inhibitor with a competitive mechanism of action targeting the acetyl-lysine pocket. The compound demonstrates potent biochemical activity (IC50 = 12 nM), favorable selectivity (50-fold BD1/BD2), and preliminary evidence of clinical"
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.6718559265136719,
+      "lexical_score": 0.75,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.6695207595825196,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "Our comprehensive preclinical characterization of NVX-0228 supports its continued clinical development as an oral BRD4-BD1 selective inhibitor. The favorable PK profile, with a half-life of 6.2 hours and 68% bioavailability, is consistent with twice-daily oral dosing. The refined IC50 of 8.5 nM, det"
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Results - Biochemical Characterization",
+      "page": 3,
+      "chunk_type": "text",
+      "dense_score": 0.6528043746948242,
+      "lexical_score": 0.75,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.6590424060821535,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "Biochemical potency was reassessed using a validated TR-FRET assay with full-length BRD4 protein. Under these optimized conditions, NVX-0228 demonstrated an IC50 of 8.5 nM (95% CI: 6.2-11.7 nM) against BRD4-BD1, with selectivity of approximately 85-fold over BD2 (BD2 IC50 = 722 nM). The potency was "
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Abstract",
+      "page": 0,
+      "chunk_type": "text",
+      "dense_score": 0.6788073182106018,
+      "lexical_score": 0.75,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 0.8,
+      "final_score": 0.6533440250158311,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "focus:BRD4",
+        "focus:BD1",
+        "penalty:NVX-CoV2373",
+        "penalty:other NVX-series"
+      ],
+      "content_preview": "NVX-0228 is a selective BRD4-BD1 inhibitor in clinical development for hematologic and solid tumor malignancies. We report updated results from the Phase I dose-escalation and expansion study (NCT05123456). In an expanded patient population (n=85), NVX-0228 demonstrated an IC50 of 10.2 nM against BR"
+    }
+  ],
+  "trace_artifact": "trace.json",
+  "trace_summary": {
+    "event_count": 9,
+    "steps": [
+      "query_received",
+      "query_planned",
+      "papers_ranked",
+      "chunks_selected_initial",
+      "claims_extracted",
+      "conflicts_grouped",
+      "adaptive_retrieval_started",
+      "chunks_selected_followup",
+      "final_synthesis_generated"
+    ],
+    "skipped_steps": [
+      "chunks_selected_followup"
+    ],
+    "models_used": [
+      "gpt-5-mini-2025-08-07",
+      "text-embedding-3-small"
+    ]
+  },
+  "answer_summary": {
+    "short_answer": "Target: BRD4 bromodomain 1 (BD1). Binding mode: disputed \u2014 one co\u2011crystal study reports competitive occupation of the acetyl\u2011lysine pocket (H\u2011bond to Asn140), while an independent structural analysis places NVX\u20110228 ~5.2 \u00c5 from the pocket and concludes it is an allosteric BD1 modulator; both are structural claims and the conflict is unresolved.",
+    "answer_artifact": "query_answer.json",
+    "markdown_artifact": "query_answer.md",
+    "citation_count": 8,
+    "synthesis_model": "gpt-5-mini-2025-08-07"
+  }
+}

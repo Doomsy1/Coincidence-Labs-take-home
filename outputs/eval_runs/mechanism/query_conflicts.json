@@ -1,0 +1,78 @@
+{
+  "query": "What is the mechanism of action of NVX-0228?",
+  "classification_model": "gpt-5-mini-2025-08-07",
+  "conflicts": [
+    {
+      "conflict_id": "conflict::mechanism_of_action_brd4_bd1::complementary_evidence",
+      "property_name": "Mechanism of action (BRD4-BD1)",
+      "grouping_key": "mechanism_of_action::brd4-bd1",
+      "comparison_scope": "property",
+      "comparison_key": "mechanism_of_action::brd4-bd1",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-1",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-3",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-7",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1"
+      ],
+      "reasoning": "Claims 1\u20133 are high-resolution structural observations (1.8 \u00c5 crystal structure) showing NVX-0228 bound to BRD4-BD1 and engaging the ZA\u2013BC groove. Claims 4 and 5 assert NVX-0228 is a (oral) selective BRD4-BD1 inhibitor in preclinical discussion and a Phase I study. The structural data support and complement the preclinical/clinical mechanism claims without contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::binding_site_brd4_bd1::complementary_evidence",
+      "property_name": "Binding site (BRD4-BD1)",
+      "grouping_key": "binding_site::brd4-bd1",
+      "comparison_scope": "property",
+      "comparison_key": "binding_site::brd4-bd1",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-2",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-5",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-6"
+      ],
+      "reasoning": "All three claims come from the same X-ray structure and describe consistent, nonconflicting structural observations: the triazolopyridazine core contacts the ZA\u2013BC hydrophobic groove, this binding correlates with a 3.4 \u00c5 ZA loop displacement toward the acetyl-lysine pocket, and that displacement collapses the acetyl-lysine pocket to preclude acetyl-lysine binding. They provide complementary mechanistic detail of the same binding event.",
+      "resolution_confidence": 0.95,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::binding_mode_brd4_bd1::direct_conflict",
+      "property_name": "Binding mode (BRD4-BD1)",
+      "grouping_key": "binding_mode::brd4-bd1",
+      "comparison_scope": "property",
+      "comparison_key": "binding_mode::brd4-bd1",
+      "status": "direct_conflict",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Structural_Basis_Selectivity_2023"
+      ],
+      "claim_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-4::claim-4",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3::claim-2",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-1",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-2"
+      ],
+      "reasoning": "Claim 1 (X-ray crystallography) reports NVX-0228 binds adjacent to but distinct from the canonical acetyl-lysine pocket (a non-canonical site). Claims 2\u20135 (including a reported co-crystal structure) state NVX-0228 occupies the acetyl-lysine recognition pocket and makes canonical interactions (Asn140, conserved water) and is a competitive acetyl-lysine pocket binder. Both describe BRD4-BD1 binding mode with structural evidence but report incompatible binding sites, so they directly conflict.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": true,
+      "recommended_followup_queries": [
+        "NVX-0228 BRD4-BD1 co-crystal structure acetyl-lysine pocket",
+        "NVX-0228 structural basis selectivity BRD4 non-canonical site",
+        "compare NVX-0228 crystal structures BRD4 BD1"
+      ]
+    }
+  ],
+  "conflict_count": 3
+}

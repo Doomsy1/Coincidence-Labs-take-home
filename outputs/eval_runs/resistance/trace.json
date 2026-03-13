@@ -1,0 +1,259 @@
+[
+  {
+    "event_type": "pipeline_step",
+    "step": "query_received",
+    "timestamp": "2026-03-13T16:22:24.364346Z",
+    "inputs": {
+      "query": "What resistance mechanisms have been identified?",
+      "top_papers": 4,
+      "top_chunks": 8
+    },
+    "outputs": {
+      "status": "received"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "query_planned",
+    "timestamp": "2026-03-13T16:22:47.381177Z",
+    "inputs": {
+      "query": "What resistance mechanisms have been identified?"
+    },
+    "outputs": {
+      "category": "resistance",
+      "must_have_properties": [
+        "resistance mechanism",
+        "prevalence",
+        "mutation",
+        "biomarker",
+        "molecular context"
+      ],
+      "expected_units": [
+        "%",
+        "cases",
+        "per-patient"
+      ],
+      "preferred_sections": [
+        "Results",
+        "Discussion",
+        "Abstract"
+      ],
+      "follow_up_terms": [
+        "acquired resistance",
+        "primary resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "drug efflux",
+        "target amplification",
+        "splice variant",
+        "loss of function"
+      ],
+      "comparison_rules": [
+        "direct_conflict: same context, contradictory claims",
+        "methodological_variation: same mechanism reported using different models/assays (cell lines vs patients)",
+        "temporal_update: later data cuts or larger cohorts supersede earlier reports",
+        "different_population: prevalence differences across tumor types, species, or clinical cohorts",
+        "incomparable_measurement: molecular mechanism evidence vs phenotypic resistance rates are different evidence types"
+      ],
+      "retrieval_queries": [
+        "What resistance mechanisms have been identified?",
+        "resistance mechanism",
+        "prevalence",
+        "mutation",
+        "biomarker",
+        "molecular context",
+        "acquired resistance",
+        "primary resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "drug efflux",
+        "target amplification",
+        "splice variant",
+        "loss of function"
+      ],
+      "retrieval_query_count": 15,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 23015
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "papers_ranked",
+    "timestamp": "2026-03-13T16:22:47.984896Z",
+    "inputs": {
+      "retrieval_queries": [
+        "What resistance mechanisms have been identified?",
+        "resistance mechanism",
+        "prevalence",
+        "mutation",
+        "biomarker",
+        "molecular context",
+        "acquired resistance",
+        "primary resistance",
+        "secondary mutation",
+        "gatekeeper mutation",
+        "bypass signaling",
+        "drug efflux",
+        "target amplification",
+        "splice variant",
+        "loss of function"
+      ],
+      "retrieval_query_count": 15,
+      "top_papers_requested": 4
+    },
+    "outputs": {
+      "top_paper_count": 4,
+      "top_paper_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_paper_scores": [
+        0.510028600692749,
+        0.49001938104629517,
+        0.48870623111724854,
+        0.3795442581176758
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "selected_summary_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+        "NVX-0228_Updated_Phase1_Results_2025::summary",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::summary",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::summary"
+      ],
+      "_model": "text-embedding-3-small"
+    },
+    "latency_ms": 601
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_initial",
+    "timestamp": "2026-03-13T16:22:48.031084Z",
+    "inputs": {
+      "top_paper_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023"
+      ],
+      "top_chunks_requested": 8
+    },
+    "outputs": {
+      "selected_chunk_count": 8,
+      "selected_chunk_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+      ],
+      "selected_chunk_paper_ids": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ]
+    },
+    "latency_ms": 43
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "claims_extracted",
+    "timestamp": "2026-03-13T16:23:28.413405Z",
+    "inputs": {
+      "selected_chunk_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-2"
+      ],
+      "selected_chunk_count": 8
+    },
+    "outputs": {
+      "batch_count": 8,
+      "raw_claim_count": 17,
+      "claim_count": 17,
+      "dropped_claim_count": 0,
+      "claims_artifact": "query_claims.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 40381
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "conflicts_grouped",
+    "timestamp": "2026-03-13T16:23:35.305505Z",
+    "inputs": {
+      "claim_count": 17
+    },
+    "outputs": {
+      "conflict_count": 1,
+      "singleton_count": 11,
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 0,
+      "conflicts_artifact": "query_conflicts.json",
+      "singletons_artifact": "query_singletons.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 6890
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "adaptive_retrieval_skipped",
+    "timestamp": "2026-03-13T16:23:35.307513Z",
+    "inputs": {
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 0
+    },
+    "outputs": {
+      "status": "skipped",
+      "reason": "adaptive retrieval not triggered"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_followup",
+    "timestamp": "2026-03-13T16:23:35.308519Z",
+    "inputs": {
+      "follow_up_query_count": 0
+    },
+    "outputs": {
+      "status": "skipped",
+      "selected_chunk_count": 0,
+      "selected_chunk_ids": [],
+      "reason": "adaptive retrieval not triggered"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "final_synthesis_generated",
+    "timestamp": "2026-03-13T16:24:20.920175Z",
+    "inputs": {
+      "claim_count": 17,
+      "conflict_count": 1,
+      "singleton_count": 11
+    },
+    "outputs": {
+      "status": "completed",
+      "result_artifact": "query_results.json",
+      "answer_artifact": "query_answer.json",
+      "markdown_artifact": "query_answer.md",
+      "citation_count": 8,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 45610
+  }
+]

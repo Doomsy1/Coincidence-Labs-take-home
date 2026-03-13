@@ -1,0 +1,264 @@
+[
+  {
+    "event_type": "pipeline_step",
+    "step": "query_received",
+    "timestamp": "2026-03-13T16:24:20.924197Z",
+    "inputs": {
+      "query": "What toxicity was observed with NVX-0228?",
+      "top_papers": 4,
+      "top_chunks": 8
+    },
+    "outputs": {
+      "status": "received"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "query_planned",
+    "timestamp": "2026-03-13T16:24:44.842262Z",
+    "inputs": {
+      "query": "What toxicity was observed with NVX-0228?"
+    },
+    "outputs": {
+      "category": "toxicity",
+      "must_have_properties": [
+        "adverse_event",
+        "severity_grade",
+        "incidence_rate",
+        "DLT",
+        "SAE"
+      ],
+      "expected_units": [
+        "%",
+        "Grade",
+        "mg"
+      ],
+      "preferred_sections": [
+        "Results",
+        "Methods",
+        "Discussion"
+      ],
+      "follow_up_terms": [
+        "adverse events",
+        "safety",
+        "tolerability",
+        "dose-limiting toxicity",
+        "treatment-emergent",
+        "SAE"
+      ],
+      "comparison_rules": [
+        "severity_grade and incidence_rate are complementary \u2014 report both when available",
+        "different doses are methodological_variation \u2014 compare toxicity by dose cohort",
+        "animal data versus human data = different_population",
+        "same trial later report or larger cut = temporal_update",
+        "contradictory claims in same population/context = direct_conflict"
+      ],
+      "retrieval_queries": [
+        "What toxicity was observed with NVX-0228?",
+        "NVX-0228 adverse_event",
+        "NVX-0228 severity_grade",
+        "NVX-0228 incidence_rate",
+        "NVX-0228 DLT",
+        "NVX-0228 SAE",
+        "NVX-0228 adverse events",
+        "NVX-0228 safety",
+        "NVX-0228 tolerability",
+        "NVX-0228 dose-limiting toxicity",
+        "NVX-0228 treatment-emergent"
+      ],
+      "retrieval_query_count": 11,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 23917
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "papers_ranked",
+    "timestamp": "2026-03-13T16:24:45.199133Z",
+    "inputs": {
+      "retrieval_queries": [
+        "What toxicity was observed with NVX-0228?",
+        "NVX-0228 adverse_event",
+        "NVX-0228 severity_grade",
+        "NVX-0228 incidence_rate",
+        "NVX-0228 DLT",
+        "NVX-0228 SAE",
+        "NVX-0228 adverse events",
+        "NVX-0228 safety",
+        "NVX-0228 tolerability",
+        "NVX-0228 dose-limiting toxicity",
+        "NVX-0228 treatment-emergent"
+      ],
+      "retrieval_query_count": 11,
+      "top_papers_requested": 4
+    },
+    "outputs": {
+      "top_paper_count": 4,
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024"
+      ],
+      "top_paper_scores": [
+        0.7197873592376709,
+        0.7018165588378906,
+        0.6799657940864563,
+        0.6689336895942688
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "selected_summary_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+        "NVX-0228_Updated_Phase1_Results_2025::summary",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::summary"
+      ],
+      "_model": "text-embedding-3-small"
+    },
+    "latency_ms": 354
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_initial",
+    "timestamp": "2026-03-13T16:24:45.237484Z",
+    "inputs": {
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024"
+      ],
+      "top_chunks_requested": 8
+    },
+    "outputs": {
+      "selected_chunk_count": 8,
+      "selected_chunk_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4"
+      ],
+      "selected_chunk_paper_ids": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ]
+    },
+    "latency_ms": 36
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "claims_extracted",
+    "timestamp": "2026-03-13T16:25:26.572458Z",
+    "inputs": {
+      "selected_chunk_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4"
+      ],
+      "selected_chunk_count": 8
+    },
+    "outputs": {
+      "batch_count": 8,
+      "raw_claim_count": 25,
+      "claim_count": 25,
+      "dropped_claim_count": 0,
+      "claims_artifact": "query_claims.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 41332
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "conflicts_grouped",
+    "timestamp": "2026-03-13T16:25:40.886071Z",
+    "inputs": {
+      "claim_count": 25
+    },
+    "outputs": {
+      "conflict_count": 4,
+      "singleton_count": 16,
+      "needs_more_retrieval_conflict_count": 2,
+      "follow_up_query_count": 4,
+      "conflicts_artifact": "query_conflicts.json",
+      "singletons_artifact": "query_singletons.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 14312
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "adaptive_retrieval_started",
+    "timestamp": "2026-03-13T16:25:40.887455Z",
+    "inputs": {
+      "needs_more_retrieval_conflict_count": 2,
+      "follow_up_query_count": 10
+    },
+    "outputs": {
+      "status": "triggered",
+      "follow_up_queries": [
+        "NVX-0228 AND (toxicity OR \"adverse events\" OR safety) AND (trial OR phase OR cohort)",
+        "NVX-0228 AND (\"dose-limiting\" OR DLT OR SAE OR \"serious adverse\")",
+        "NVX-0228 AND (grade OR CTCAE OR severity)",
+        "NVX-0228 AND (incidence OR percent OR % OR frequency)",
+        "NVX-0228 adverse event grade",
+        "NVX-0228 dose limiting toxicity",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024 fatigue 30% study details",
+        "fatigue incidence 30% BRD4 inhibitors sample size 82 trial/population",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024 nausea 18% study details",
+        "NVX-0228 NCT05123456 nausea 12% full report"
+      ]
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_followup",
+    "timestamp": "2026-03-13T16:27:39.692626Z",
+    "inputs": {
+      "follow_up_query_count": 10
+    },
+    "outputs": {
+      "status": "completed",
+      "selected_chunk_count": 2,
+      "selected_chunk_ids": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6"
+      ],
+      "added_claim_count": 5,
+      "updated_conflict_count": 7,
+      "reason": null
+    },
+    "latency_ms": 118803
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "final_synthesis_generated",
+    "timestamp": "2026-03-13T16:28:33.565372Z",
+    "inputs": {
+      "claim_count": 30,
+      "conflict_count": 7,
+      "singleton_count": 15
+    },
+    "outputs": {
+      "status": "completed",
+      "result_artifact": "query_results.json",
+      "answer_artifact": "query_answer.json",
+      "markdown_artifact": "query_answer.md",
+      "citation_count": 8,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 53871
+  }
+]

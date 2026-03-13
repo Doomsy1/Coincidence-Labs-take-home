@@ -1,0 +1,585 @@
+{
+  "query": "What toxicity was observed with NVX-0228?",
+  "synthesis_model": "gpt-5-mini-2025-08-07",
+  "answer_markdown": "## Question\nWhat toxicity was observed with NVX-0228?\n\n## Short Answer\nThe principal toxicity signal for NVX-0228 is thrombocytopenia. Early Phase I (n=48) reported mild thrombocytopenia in 15% (all Grade 1\u20132) with fatigue (21%) and nausea (12%) as other common AEs (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8). In an expanded Phase I (n=85) thrombocytopenia was 22% (all grades) with 5% Grade 3\u20134 (NVX-0228_Updated_Phase1_Results_2025, p.1). A comparative dataset reports higher rates (41% all grades; 8% Grade 3\u20134, n=82) and similar non-hematologic AEs (BRD4_Inhibitors_Hematologic_Comparative_2024, p.10). No human DLTs were observed up to 150 mg BID; preclinical cynomolgus studies showed dose-limiting thrombocytopenia (32% at 200 mg/kg/day, 18% at 100 mg/kg/day) (NVX-0228_Pharmacokinetic_Profile_2024, p.8).\n\n## Evidence From Multiple Papers\n- Phase I dose-escalation (NCT05123456): mild thrombocytopenia 15% (all Grade 1\u20132), fatigue 21%, nausea 12%; no DLTs observed up to 150 mg BID (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8).\n- Updated Phase I (expanded n=85): thrombocytopenia 22% (all grades), Grade 3\u20134 thrombocytopenia 5% (NVX-0228_Updated_Phase1_Results_2025, p.1); exposure (AUC) correlated with thrombocytopenia risk at RP2D 200 mg BID (NVX-0228_Updated_Phase1_Results_2025, p.11).\n- Comparative safety table for BRD4 inhibitors (NVX-0228, n=82): thrombocytopenia 41% / 8% (all grades / Grade 3\u20134); fatigue 30%; nausea 18% (BRD4_Inhibitors_Hematologic_Comparative_2024, p.10).\n- Preclinical toxicology (cynomolgus monkeys): primary dose-limiting finding thrombocytopenia \u2014 32% at 200 mg/kg/day (dose-limiting), 18% at 100 mg/kg/day (generally Grade 1\u20132); platelet nadirs days 10\u201314 with recovery after cessation (NVX-0228_Pharmacokinetic_Profile_2024, p.8).\n- Authors note thrombocytopenia remains the primary safety concern across preclinical and clinical data (NVX-0228_Pharmacokinetic_Profile_2024, p.11; NVX-0228_Novel_BRD4_Inhibitor_2023, p.13).\n\n## Conflicts and How to Interpret Them\n- Reported fatigue rates differ (21% in the initial Phase I vs 30% in the comparative table). This is classified as insufficient_evidence to ascribe a true discrepancy because the comparative entry lacks full methodological/context details (conflict::fatigue_incidence::insufficient_evidence).\n- Nausea rates differ (12% initial Phase I vs 18% comparative); this likely reflects methodological or population differences between studies rather than a direct contradiction (conflict::nausea_incidence::methodological_variation).\n- Thrombocytopenia incidence differs between species/study types (clinical reports vs preclinical cynomolgus data). This is a different_population issue: preclinical dose findings (including DLTs) are not directly comparable to human clinical incidence (conflict::thrombocytopenia_incidence::different_population).\n- Grade 3\u20134 thrombocytopenia estimates vary across human reports (8% in a comparative cohort, 5% in an expanded Phase I update). This is best viewed as a temporal_update/precision change from additional/expanded clinical data rather than an outright contradiction (conflict::grade_3_4_thrombocytopenia_incidence::temporal_update).\n- Reported \"nausea\" entries mix all-grade and Grade 3\u20134 categories; comparisons across severity groupings are not directly comparable (conflict::grade_3_4_nausea_incidence::incomparable_measurement).\n\n## Bottom-Line Synthesis\nThrombocytopenia is the predominant toxicity concern for NVX-0228 across preclinical and clinical datasets, with clinical all-grade incidence reported ~15\u201322% (initial vs expanded cohorts) and Grade 3\u20134 events reported 5\u20138% in different human datasets. Other common AEs include fatigue and nausea with variable reported frequencies. No human DLTs were observed up to 150 mg BID in the initial trial, but dose-limiting thrombocytopenia occurred in cynomolgus monkeys at high doses; exposure (AUC) in humans correlates with thrombocytopenia risk, supporting monitoring/ exposure-adjusted dosing strategies (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8; NVX-0228_Updated_Phase1_Results_2025, pp.1,11; NVX-0228_Pharmacokinetic_Profile_2024, p.8; BRD4_Inhibitors_Hematologic_Comparative_2024, p.10).\n\n## Citations\nNVX-0228_Novel_BRD4_Inhibitor_2023 | NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity | p.8\nNVX-0228_Novel_BRD4_Inhibitor_2023 | NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity | p.13\nNVX-0228_Updated_Phase1_Results_2025 | Safety and Efficacy of NVX-0228: Updated Phase I Results | p.1\nNVX-0228_Updated_Phase1_Results_2025 | Safety and Efficacy of NVX-0228: Updated Phase I Results | p.11\nBRD4_Inhibitors_Hematologic_Comparative_2024 | BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study | p.10\nBRD4_Inhibitors_Hematologic_Comparative_2024 | BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study | p.10\nNVX-0228_Pharmacokinetic_Profile_2024 | Pharmacokinetic Profile of NVX-0228 in Preclinical Models | p.8\nNVX-0228_Pharmacokinetic_Profile_2024 | Pharmacokinetic Profile of NVX-0228 in Preclinical Models | p.11",
+  "selected_chunk_ids": [
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+    "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+    "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2",
+    "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6"
+  ],
+  "supporting_chunk_ids": [
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+    "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+    "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+    "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+    "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6",
+    "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8"
+  ],
+  "claim_count": 30,
+  "conflict_count": 7,
+  "citation_count": 8,
+  "answer_package": {
+    "query": "What toxicity was observed with NVX-0228?",
+    "short_answer": "The main observed toxicity was thrombocytopenia: in early Phase I it was 15% (all Grade 1\u20132, n=48) and in an expanded Phase I cohort 22% (all grades) with 5% Grade 3\u20134; a comparative dataset reports 41% all grades / 8% Grade 3\u20134 (n=82). Other common AEs were fatigue (21% initial; 30% in a comparative series) and nausea (12% initial; 18% comparative). No dose-limiting toxicities were seen in humans up to 150 mg BID; dose-limiting thrombocytopenia was seen in cynomolgus monkeys (32% at 200 mg/kg/day; 18% at 100 mg/kg/day). No SAEs are reported in the provided chunks.",
+    "evidence": [
+      {
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "dense_score": 0.7530576586723328,
+        "lexical_score": 1.0,
+        "final_score": 0.764181712269783,
+        "selection_reason": "Selected from Results - Clinical Safety with dense=0.753, lexical=1.000, final=0.764."
+      },
+      {
+        "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+        "dense_score": 0.6586934328079224,
+        "lexical_score": 1.0,
+        "final_score": 0.7122813880443574,
+        "selection_reason": "Selected from Discussion with dense=0.659, lexical=1.000, final=0.712."
+      },
+      {
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "dense_score": 0.6576873064041138,
+        "lexical_score": 1.0,
+        "final_score": 0.7117280185222626,
+        "selection_reason": "Selected from Results - Safety with dense=0.658, lexical=1.000, final=0.712."
+      },
+      {
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "dense_score": 0.6502128839492798,
+        "lexical_score": 1.0,
+        "final_score": 0.707617086172104,
+        "selection_reason": "Selected from Results - Safety with dense=0.650, lexical=1.000, final=0.708."
+      },
+      {
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "dense_score": 0.7135158777236938,
+        "lexical_score": 0.8,
+        "final_score": 0.6824337327480319,
+        "selection_reason": "Selected from Abstract with dense=0.714, lexical=0.800, final=0.682."
+      },
+      {
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "dense_score": 0.692603588104248,
+        "lexical_score": 0.6666666666666666,
+        "final_score": 0.6642653067906699,
+        "selection_reason": "Selected from Results - Pharmacokinetics with dense=0.693, lexical=0.667, final=0.664."
+      },
+      {
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "dense_score": 0.5684514045715332,
+        "lexical_score": 1.0,
+        "final_score": 0.6626482725143433,
+        "selection_reason": "Selected from Discussion with dense=0.568, lexical=1.000, final=0.663."
+      },
+      {
+        "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4",
+        "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+        "dense_score": 0.6714972853660583,
+        "lexical_score": 0.6666666666666666,
+        "final_score": 0.6526568402846655,
+        "selection_reason": "Selected from Results - Pharmacokinetics in Cynomolgus Monkey with dense=0.671, lexical=0.667, final=0.653."
+      },
+      {
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2",
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "dense_score": 0.7124435305595398,
+        "lexical_score": 1.0,
+        "final_score": 0.7418439418077469,
+        "selection_reason": "Selected from Results - Safety with dense=0.712, lexical=1.000, final=0.742."
+      },
+      {
+        "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6",
+        "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+        "dense_score": 0.4938850700855255,
+        "lexical_score": 0.6,
+        "final_score": 0.6416367885470391,
+        "selection_reason": "Selected from Results - Toxicology with dense=0.494, lexical=0.600, final=0.642."
+      }
+    ],
+    "conflicts": [
+      {
+        "conflict_id": "conflict::fatigue_incidence::insufficient_evidence",
+        "property_name": "Fatigue incidence",
+        "grouping_key": "toxicity_event_rate::fatigue::all_grades",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::fatigue::all_grades",
+        "status": "insufficient_evidence",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024",
+          "NVX-0228_Novel_BRD4_Inhibitor_2023"
+        ],
+        "claim_ids": [
+          "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-2",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-9"
+        ],
+        "reasoning": "Both claims report all-grade fatigue rates (21% vs 30%) but Claim 2 lacks assay_type, population, trial/phase, and cohort details while Claim 1 is a Phase I trial in a defined patient cohort (n=48, treatment-related). Without contextual details for Claim 2, the difference cannot be attributed to methodological variation, population differences, or true conflict.",
+        "resolution_confidence": 0.45,
+        "needs_more_retrieval": true,
+        "recommended_followup_queries": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024 fatigue 30% study details",
+          "BRD4 inhibitors hematologic comparative 2024 cohort methods sample size 82",
+          "fatigue incidence BRD4 inhibitor 30% source"
+        ]
+      },
+      {
+        "conflict_id": "conflict::nausea_incidence::methodological_variation",
+        "property_name": "Nausea incidence",
+        "grouping_key": "toxicity_event_rate::nausea::all_grades",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::nausea::all_grades",
+        "status": "methodological_variation",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024",
+          "NVX-0228_Novel_BRD4_Inhibitor_2023"
+        ],
+        "claim_ids": [
+          "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-3",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-11"
+        ],
+        "reasoning": "Both claims report all-grade nausea rates (12% vs 18%) for ostensibly related clinical contexts, but claim 1 is a Phase I trial in a defined patient cohort (n=48) while claim 2 lacks trial/assay/cohort details (n=82). The numeric discrepancy is plausibly due to differences in study type, population or reporting rather than direct contradiction.",
+        "resolution_confidence": 0.65,
+        "needs_more_retrieval": true,
+        "recommended_followup_queries": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024 nausea 18% source cohort",
+          "nausea incidence 18% study details BRD4 inhibitors"
+        ]
+      },
+      {
+        "conflict_id": "conflict::thrombocytopenia_incidence::different_population",
+        "property_name": "Thrombocytopenia incidence",
+        "grouping_key": "toxicity_event_rate::thrombocytopenia::all_grades",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::thrombocytopenia::all_grades",
+        "status": "different_population",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024",
+          "NVX-0228_Pharmacokinetic_Profile_2024"
+        ],
+        "claim_ids": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-1",
+          "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6::claim-2"
+        ],
+        "reasoning": "Claim 1 reports 41% (sample size 82) with no species or study context provided; Claim 2 reports 18% in cynomolgus monkeys in a 28-day repeat-dose study at 100 mg/kg/day (generally Grade 1\u20132). The differing species and study context (preclinical dosing/timepoint) explain the discrepant incidence rates.",
+        "resolution_confidence": 0.9,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      },
+      {
+        "conflict_id": "conflict::grade_3_4_thrombocytopenia_incidence::temporal_update",
+        "property_name": "Grade 3/4 Thrombocytopenia incidence",
+        "grouping_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+        "status": "temporal_update",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024",
+          "NVX-0228_Updated_Phase1_Results_2025"
+        ],
+        "claim_ids": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-2",
+          "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-2"
+        ],
+        "reasoning": "Both claims report Grade 3-4 thrombocytopenia for NVX-0228 but at different times/populations: claim 1 reports 8% (n=82) while claim 2 is a later Phase I expanded-population update reporting 5% (n=85). This represents an updated estimate in a different/larger cohort rather than a direct methodological conflict.",
+        "resolution_confidence": 0.9,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      },
+      {
+        "conflict_id": "conflict::anemia_incidence::agreement",
+        "property_name": "Anemia incidence",
+        "grouping_key": "toxicity_event_rate::anemia::all_grades",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::anemia::all_grades",
+        "status": "agreement",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024"
+        ],
+        "claim_ids": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-5",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2::claim-1"
+        ],
+        "reasoning": "Both claims report the same anemia incidence (28% all grades) with identical sample size (n=82) from the same paper/table, so they are materially consistent.",
+        "resolution_confidence": 0.95,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      },
+      {
+        "conflict_id": "conflict::grade_3_4_anemia_incidence::agreement",
+        "property_name": "Grade 3/4 Anemia incidence",
+        "grouping_key": "toxicity_event_rate::anemia::grade-3-4",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::anemia::grade-3-4",
+        "status": "agreement",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024"
+        ],
+        "claim_ids": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-6",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2::claim-2"
+        ],
+        "reasoning": "Both claims report the same Grade 3-4 anemia incidence (4%) from the same study/cohort (n=82); one specifies the table/column but does not change the measurement, so they are materially consistent.",
+        "resolution_confidence": 0.95,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      },
+      {
+        "conflict_id": "conflict::grade_3_4_nausea_incidence::incomparable_measurement",
+        "property_name": "Grade 3/4 Nausea incidence",
+        "grouping_key": "toxicity_event_rate::nausea::grade-3-4",
+        "comparison_scope": "property",
+        "comparison_key": "toxicity_event_rate::nausea::grade-3-4",
+        "status": "incomparable_measurement",
+        "participating_papers": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024"
+        ],
+        "claim_ids": [
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-12",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5::claim-1",
+          "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5::claim-2"
+        ],
+        "reasoning": "Claims 1 and 3 both report 0% for Grade 3-4 nausea (same sample size 82). Claim 2 reports 18% but explicitly for nausea incidence (all grades). The all-grades versus Grade 3-4 severity grouping are different measurement definitions and not directly comparable.",
+        "resolution_confidence": 0.9,
+        "needs_more_retrieval": false,
+        "recommended_followup_queries": []
+      }
+    ],
+    "synthesis": "## Question\nWhat toxicity was observed with NVX-0228?\n\n## Short Answer\nThe principal toxicity signal for NVX-0228 is thrombocytopenia. Early Phase I (n=48) reported mild thrombocytopenia in 15% (all Grade 1\u20132) with fatigue (21%) and nausea (12%) as other common AEs (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8). In an expanded Phase I (n=85) thrombocytopenia was 22% (all grades) with 5% Grade 3\u20134 (NVX-0228_Updated_Phase1_Results_2025, p.1). A comparative dataset reports higher rates (41% all grades; 8% Grade 3\u20134, n=82) and similar non-hematologic AEs (BRD4_Inhibitors_Hematologic_Comparative_2024, p.10). No human DLTs were observed up to 150 mg BID; preclinical cynomolgus studies showed dose-limiting thrombocytopenia (32% at 200 mg/kg/day, 18% at 100 mg/kg/day) (NVX-0228_Pharmacokinetic_Profile_2024, p.8).\n\n## Evidence From Multiple Papers\n- Phase I dose-escalation (NCT05123456): mild thrombocytopenia 15% (all Grade 1\u20132), fatigue 21%, nausea 12%; no DLTs observed up to 150 mg BID (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8).\n- Updated Phase I (expanded n=85): thrombocytopenia 22% (all grades), Grade 3\u20134 thrombocytopenia 5% (NVX-0228_Updated_Phase1_Results_2025, p.1); exposure (AUC) correlated with thrombocytopenia risk at RP2D 200 mg BID (NVX-0228_Updated_Phase1_Results_2025, p.11).\n- Comparative safety table for BRD4 inhibitors (NVX-0228, n=82): thrombocytopenia 41% / 8% (all grades / Grade 3\u20134); fatigue 30%; nausea 18% (BRD4_Inhibitors_Hematologic_Comparative_2024, p.10).\n- Preclinical toxicology (cynomolgus monkeys): primary dose-limiting finding thrombocytopenia \u2014 32% at 200 mg/kg/day (dose-limiting), 18% at 100 mg/kg/day (generally Grade 1\u20132); platelet nadirs days 10\u201314 with recovery after cessation (NVX-0228_Pharmacokinetic_Profile_2024, p.8).\n- Authors note thrombocytopenia remains the primary safety concern across preclinical and clinical data (NVX-0228_Pharmacokinetic_Profile_2024, p.11; NVX-0228_Novel_BRD4_Inhibitor_2023, p.13).\n\n## Conflicts and How to Interpret Them\n- Reported fatigue rates differ (21% in the initial Phase I vs 30% in the comparative table). This is classified as insufficient_evidence to ascribe a true discrepancy because the comparative entry lacks full methodological/context details (conflict::fatigue_incidence::insufficient_evidence).\n- Nausea rates differ (12% initial Phase I vs 18% comparative); this likely reflects methodological or population differences between studies rather than a direct contradiction (conflict::nausea_incidence::methodological_variation).\n- Thrombocytopenia incidence differs between species/study types (clinical reports vs preclinical cynomolgus data). This is a different_population issue: preclinical dose findings (including DLTs) are not directly comparable to human clinical incidence (conflict::thrombocytopenia_incidence::different_population).\n- Grade 3\u20134 thrombocytopenia estimates vary across human reports (8% in a comparative cohort, 5% in an expanded Phase I update). This is best viewed as a temporal_update/precision change from additional/expanded clinical data rather than an outright contradiction (conflict::grade_3_4_thrombocytopenia_incidence::temporal_update).\n- Reported \"nausea\" entries mix all-grade and Grade 3\u20134 categories; comparisons across severity groupings are not directly comparable (conflict::grade_3_4_nausea_incidence::incomparable_measurement).\n\n## Bottom-Line Synthesis\nThrombocytopenia is the predominant toxicity concern for NVX-0228 across preclinical and clinical datasets, with clinical all-grade incidence reported ~15\u201322% (initial vs expanded cohorts) and Grade 3\u20134 events reported 5\u20138% in different human datasets. Other common AEs include fatigue and nausea with variable reported frequencies. No human DLTs were observed up to 150 mg BID in the initial trial, but dose-limiting thrombocytopenia occurred in cynomolgus monkeys at high doses; exposure (AUC) in humans correlates with thrombocytopenia risk, supporting monitoring/ exposure-adjusted dosing strategies (NVX-0228_Novel_BRD4_Inhibitor_2023, p.8; NVX-0228_Updated_Phase1_Results_2025, pp.1,11; NVX-0228_Pharmacokinetic_Profile_2024, p.8; BRD4_Inhibitors_Hematologic_Comparative_2024, p.10).",
+    "citations": [
+      {
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+        "page": 7,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+        "page": 12,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "page": 0,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+        "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+        "page": 10,
+        "quote_span": null
+      },
+      {
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+        "page": 9,
+        "quote_span": null
+      },
+      {
+        "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+        "page": 9,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+        "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6",
+        "page": 7,
+        "quote_span": null
+      },
+      {
+        "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+        "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "page": 10,
+        "quote_span": null
+      }
+    ],
+    "trace_summary": {
+      "step_count": 9,
+      "retrieved_chunk_count": 10,
+      "claim_count": 30,
+      "conflict_count": 7,
+      "cited_paper_count": 4
+    },
+    "trace": [
+      {
+        "event_type": "pipeline_step",
+        "step": "query_received",
+        "timestamp": "2026-03-13T16:24:20.924197Z",
+        "inputs": {
+          "query": "What toxicity was observed with NVX-0228?",
+          "top_papers": 4,
+          "top_chunks": 8
+        },
+        "outputs": {
+          "status": "received"
+        },
+        "latency_ms": 0
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "query_planned",
+        "timestamp": "2026-03-13T16:24:44.842262Z",
+        "inputs": {
+          "query": "What toxicity was observed with NVX-0228?"
+        },
+        "outputs": {
+          "category": "toxicity",
+          "must_have_properties": [
+            "adverse_event",
+            "severity_grade",
+            "incidence_rate",
+            "DLT",
+            "SAE"
+          ],
+          "expected_units": [
+            "%",
+            "Grade",
+            "mg"
+          ],
+          "preferred_sections": [
+            "Results",
+            "Methods",
+            "Discussion"
+          ],
+          "follow_up_terms": [
+            "adverse events",
+            "safety",
+            "tolerability",
+            "dose-limiting toxicity",
+            "treatment-emergent",
+            "SAE"
+          ],
+          "comparison_rules": [
+            "severity_grade and incidence_rate are complementary \u2014 report both when available",
+            "different doses are methodological_variation \u2014 compare toxicity by dose cohort",
+            "animal data versus human data = different_population",
+            "same trial later report or larger cut = temporal_update",
+            "contradictory claims in same population/context = direct_conflict"
+          ],
+          "retrieval_queries": [
+            "What toxicity was observed with NVX-0228?",
+            "NVX-0228 adverse_event",
+            "NVX-0228 severity_grade",
+            "NVX-0228 incidence_rate",
+            "NVX-0228 DLT",
+            "NVX-0228 SAE",
+            "NVX-0228 adverse events",
+            "NVX-0228 safety",
+            "NVX-0228 tolerability",
+            "NVX-0228 dose-limiting toxicity",
+            "NVX-0228 treatment-emergent"
+          ],
+          "retrieval_query_count": 11,
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 23917
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "papers_ranked",
+        "timestamp": "2026-03-13T16:24:45.199133Z",
+        "inputs": {
+          "retrieval_queries": [
+            "What toxicity was observed with NVX-0228?",
+            "NVX-0228 adverse_event",
+            "NVX-0228 severity_grade",
+            "NVX-0228 incidence_rate",
+            "NVX-0228 DLT",
+            "NVX-0228 SAE",
+            "NVX-0228 adverse events",
+            "NVX-0228 safety",
+            "NVX-0228 tolerability",
+            "NVX-0228 dose-limiting toxicity",
+            "NVX-0228 treatment-emergent"
+          ],
+          "retrieval_query_count": 11,
+          "top_papers_requested": 4
+        },
+        "outputs": {
+          "top_paper_count": 4,
+          "top_paper_ids": [
+            "NVX-0228_Pharmacokinetic_Profile_2024",
+            "NVX-0228_Updated_Phase1_Results_2025",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024"
+          ],
+          "top_paper_scores": [
+            0.7197873592376709,
+            0.7018165588378906,
+            0.6799657940864563,
+            0.6689336895942688
+          ],
+          "embedding_model": "text-embedding-3-small",
+          "selected_summary_ids": [
+            "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+            "NVX-0228_Updated_Phase1_Results_2025::summary",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::summary"
+          ],
+          "_model": "text-embedding-3-small"
+        },
+        "latency_ms": 354
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "chunks_selected_initial",
+        "timestamp": "2026-03-13T16:24:45.237484Z",
+        "inputs": {
+          "top_paper_ids": [
+            "NVX-0228_Pharmacokinetic_Profile_2024",
+            "NVX-0228_Updated_Phase1_Results_2025",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024"
+          ],
+          "top_chunks_requested": 8
+        },
+        "outputs": {
+          "selected_chunk_count": 8,
+          "selected_chunk_ids": [
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+            "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+            "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4"
+          ],
+          "selected_chunk_paper_ids": [
+            "BRD4_Inhibitors_Hematologic_Comparative_2024",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023",
+            "NVX-0228_Pharmacokinetic_Profile_2024",
+            "NVX-0228_Updated_Phase1_Results_2025"
+          ]
+        },
+        "latency_ms": 36
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "claims_extracted",
+        "timestamp": "2026-03-13T16:25:26.572458Z",
+        "inputs": {
+          "selected_chunk_ids": [
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+            "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-5",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+            "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+            "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+            "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4"
+          ],
+          "selected_chunk_count": 8
+        },
+        "outputs": {
+          "batch_count": 8,
+          "raw_claim_count": 25,
+          "claim_count": 25,
+          "dropped_claim_count": 0,
+          "claims_artifact": "query_claims.json",
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 41332
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "conflicts_grouped",
+        "timestamp": "2026-03-13T16:25:40.886071Z",
+        "inputs": {
+          "claim_count": 25
+        },
+        "outputs": {
+          "conflict_count": 4,
+          "singleton_count": 16,
+          "needs_more_retrieval_conflict_count": 2,
+          "follow_up_query_count": 4,
+          "conflicts_artifact": "query_conflicts.json",
+          "singletons_artifact": "query_singletons.json",
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 14312
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "adaptive_retrieval_started",
+        "timestamp": "2026-03-13T16:25:40.887455Z",
+        "inputs": {
+          "needs_more_retrieval_conflict_count": 2,
+          "follow_up_query_count": 10
+        },
+        "outputs": {
+          "status": "triggered",
+          "follow_up_queries": [
+            "NVX-0228 AND (toxicity OR \"adverse events\" OR safety) AND (trial OR phase OR cohort)",
+            "NVX-0228 AND (\"dose-limiting\" OR DLT OR SAE OR \"serious adverse\")",
+            "NVX-0228 AND (grade OR CTCAE OR severity)",
+            "NVX-0228 AND (incidence OR percent OR % OR frequency)",
+            "NVX-0228 adverse event grade",
+            "NVX-0228 dose limiting toxicity",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024 fatigue 30% study details",
+            "fatigue incidence 30% BRD4 inhibitors sample size 82 trial/population",
+            "BRD4_Inhibitors_Hematologic_Comparative_2024 nausea 18% study details",
+            "NVX-0228 NCT05123456 nausea 12% full report"
+          ]
+        },
+        "latency_ms": 0
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "chunks_selected_followup",
+        "timestamp": "2026-03-13T16:27:39.692626Z",
+        "inputs": {
+          "follow_up_query_count": 10
+        },
+        "outputs": {
+          "status": "completed",
+          "selected_chunk_count": 2,
+          "selected_chunk_ids": [
+            "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::row-2",
+            "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6"
+          ],
+          "added_claim_count": 5,
+          "updated_conflict_count": 7,
+          "reason": null
+        },
+        "latency_ms": 118803
+      },
+      {
+        "event_type": "pipeline_step",
+        "step": "final_synthesis_generated",
+        "timestamp": "2026-03-13T16:28:33.565372Z",
+        "inputs": {
+          "claim_count": 30,
+          "conflict_count": 7,
+          "singleton_count": 15
+        },
+        "outputs": {
+          "status": "completed",
+          "result_artifact": "query_results.json",
+          "answer_artifact": "query_answer.json",
+          "markdown_artifact": "query_answer.md",
+          "citation_count": 8,
+          "_model": "gpt-5-mini-2025-08-07"
+        },
+        "latency_ms": 53871
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+[
+  {
+    "event_type": "pipeline_step",
+    "step": "query_received",
+    "timestamp": "2026-03-13T18:27:27.959598Z",
+    "inputs": {
+      "query": "What is the IC50 of NVX-0228?",
+      "top_papers": 4,
+      "top_chunks": 8
+    },
+    "outputs": {
+      "status": "received"
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "query_planned",
+    "timestamp": "2026-03-13T18:27:53.478843Z",
+    "inputs": {
+      "query": "What is the IC50 of NVX-0228?"
+    },
+    "outputs": {
+      "category": "potency",
+      "must_have_properties": [
+        "IC50",
+        "Kd",
+        "selectivity"
+      ],
+      "expected_units": [
+        "nM",
+        "\u03bcM",
+        "fold",
+        "uM"
+      ],
+      "preferred_sections": [
+        "Results",
+        "Methods",
+        "Abstract"
+      ],
+      "follow_up_terms": [
+        "half-maximal inhibitory concentration",
+        "IC-50",
+        "biochemical assay",
+        "cell-based assay",
+        "binding assay",
+        "Ki",
+        "binding affinity",
+        "potency"
+      ],
+      "comparison_rules": [
+        "IC50 and Kd are incomparable_measurement \u2014 related but structurally different",
+        "IC50 values from biochemical vs cell-based assays are methodological_variation",
+        "Values reported for the same assay/conditions that contradict one another are direct_conflict"
+      ],
+      "retrieval_queries": [
+        "What is the IC50 of NVX-0228?",
+        "NVX-0228 IC50",
+        "NVX-0228 Kd",
+        "NVX-0228 selectivity",
+        "NVX-0228 half-maximal inhibitory concentration",
+        "NVX-0228 IC-50",
+        "NVX-0228 biochemical assay",
+        "NVX-0228 cell-based assay",
+        "NVX-0228 binding assay",
+        "NVX-0228 Ki",
+        "NVX-0228 binding affinity",
+        "NVX-0228 potency"
+      ],
+      "retrieval_query_count": 12,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 25521
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "papers_ranked",
+    "timestamp": "2026-03-13T18:27:54.298676Z",
+    "inputs": {
+      "retrieval_queries": [
+        "What is the IC50 of NVX-0228?",
+        "NVX-0228 IC50",
+        "NVX-0228 Kd",
+        "NVX-0228 selectivity",
+        "NVX-0228 half-maximal inhibitory concentration",
+        "NVX-0228 IC-50",
+        "NVX-0228 biochemical assay",
+        "NVX-0228 cell-based assay",
+        "NVX-0228 binding assay",
+        "NVX-0228 Ki",
+        "NVX-0228 binding affinity",
+        "NVX-0228 potency"
+      ],
+      "retrieval_query_count": 12,
+      "top_papers_requested": 4
+    },
+    "outputs": {
+      "top_paper_count": 4,
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "top_paper_scores": [
+        0.7204243540763855,
+        0.7141463160514832,
+        0.6793238520622253,
+        0.6747980117797852
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "selected_summary_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+        "NVX-0228_Structural_Basis_Selectivity_2023::summary",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+        "NVX-0228_Updated_Phase1_Results_2025::summary"
+      ],
+      "_model": "text-embedding-3-small"
+    },
+    "latency_ms": 814
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_initial",
+    "timestamp": "2026-03-13T18:27:54.340431Z",
+    "inputs": {
+      "top_paper_ids": [
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "top_chunks_requested": 8
+    },
+    "outputs": {
+      "selected_chunk_count": 8,
+      "selected_chunk_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-3"
+      ],
+      "selected_chunk_paper_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Pharmacokinetic_Profile_2024",
+        "NVX-0228_Structural_Basis_Selectivity_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ]
+    },
+    "latency_ms": 38
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "claims_extracted",
+    "timestamp": "2026-03-13T18:28:22.777775Z",
+    "inputs": {
+      "selected_chunk_ids": [
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-5",
+        "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-3",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+        "NVX-0228_Pharmacokinetic_Profile_2024::chunk-3",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-3"
+      ],
+      "selected_chunk_count": 8
+    },
+    "outputs": {
+      "batch_count": 8,
+      "raw_claim_count": 19,
+      "claim_count": 17,
+      "dropped_claim_count": 2,
+      "claims_artifact": "query_claims.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 28441
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "conflicts_grouped",
+    "timestamp": "2026-03-13T18:28:35.672396Z",
+    "inputs": {
+      "claim_count": 17
+    },
+    "outputs": {
+      "conflict_count": 5,
+      "singleton_count": 4,
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 0,
+      "conflicts_artifact": "query_conflicts.json",
+      "singletons_artifact": "query_singletons.json",
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 12886
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "adaptive_retrieval_started",
+    "timestamp": "2026-03-13T18:28:35.672945Z",
+    "inputs": {
+      "needs_more_retrieval_conflict_count": 0,
+      "follow_up_query_count": 9
+    },
+    "outputs": {
+      "status": "triggered",
+      "follow_up_queries": [
+        "NVX-0228 IC50 [assay type]",
+        "NVX-0228 IC50 [target]",
+        "NVX-0228 \"half-maximal inhibitory concentration\"",
+        "NVX-0228 Kd binding assay",
+        "NVX-0228 cell-based IC50",
+        "NVX-0228 biochemical IC50",
+        "NVX-0228 orthogonal assay",
+        "NVX-0228 assay discrepancy",
+        "NVX-0228 full-length BRD4"
+      ]
+    },
+    "latency_ms": 0
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "chunks_selected_followup",
+    "timestamp": "2026-03-13T18:29:06.600267Z",
+    "inputs": {
+      "follow_up_query_count": 9
+    },
+    "outputs": {
+      "status": "completed",
+      "selected_chunk_count": 1,
+      "selected_chunk_ids": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-3"
+      ],
+      "added_claim_count": 1,
+      "updated_conflict_count": 5,
+      "reason": null
+    },
+    "latency_ms": 30925
+  },
+  {
+    "event_type": "pipeline_step",
+    "step": "final_synthesis_generated",
+    "timestamp": "2026-03-13T18:30:05.948757Z",
+    "inputs": {
+      "claim_count": 18,
+      "conflict_count": 5,
+      "singleton_count": 4
+    },
+    "outputs": {
+      "status": "completed",
+      "result_artifact": "query_results.json",
+      "answer_artifact": "query_answer.json",
+      "markdown_artifact": "query_answer.md",
+      "citation_count": 9,
+      "_model": "gpt-5-mini-2025-08-07"
+    },
+    "latency_ms": 59345
+  }
+]

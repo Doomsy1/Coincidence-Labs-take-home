@@ -1,0 +1,42 @@
+{
+  "query": "What is the mechanism of action of NVX-0228?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::binding_site_binding_pose_distance_from_acetyl_lysine_pocket::NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-1",
+      "property_name": "Binding site",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-1",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+      "value_text": "5.2 \u00c5 away from canonical site"
+    },
+    {
+      "singleton_id": "singleton::binding_site_established_bet_inhibitors::NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-2",
+      "property_name": "Binding site (ESTABLISHED-BET-INHIBITORS)",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-2",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+      "value_text": "Bind within the acetyl-lysine pocket with the triazole ring mimicking the acetyl-lysine moiety"
+    },
+    {
+      "singleton_id": "singleton::binding_mode_nvx_0228::NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-3",
+      "property_name": "Binding mode (NVX-0228)",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7::claim-3",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-7",
+      "value_text": "Allosteric inhibition (proposed)"
+    },
+    {
+      "singleton_id": "singleton::binding_mode_brd4::NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "property_name": "Binding mode (BRD4)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "value_text": "Competitive versus allosteric mechanism is debated (Kim et al. 2023 vs Chen et al. 2023)"
+    }
+  ],
+  "singleton_count": 4
+}

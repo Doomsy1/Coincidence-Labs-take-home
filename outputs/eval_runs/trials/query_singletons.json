@@ -1,0 +1,285 @@
+{
+  "query": "What clinical trials have been conducted with NVX-0228?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::other_trial_id::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-1",
+      "property_name": "Trial ID",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-1",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "NCT05123456"
+    },
+    {
+      "singleton_id": "singleton::other_phase::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-2",
+      "property_name": "Phase",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-2",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "Phase I"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_treatment_related_thrombocytopenia_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-5",
+      "property_name": "Treatment Related Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-5",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "15%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_treatment_related_fatigue_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-6",
+      "property_name": "Treatment Related Fatigue incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-6",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "21%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_treatment_related_nausea_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-7",
+      "property_name": "Treatment Related Nausea incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-7",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "12%"
+    },
+    {
+      "singleton_id": "singleton::other_dose_limiting_toxicities_observed_up_to_150_mg_bid::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-8",
+      "property_name": "Dose-limiting toxicities observed up to 150 mg BID",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-8",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "No dose-limiting toxicities observed at doses up to 150 mg BID"
+    },
+    {
+      "singleton_id": "singleton::other_recommended_phase_ii_dose_rp2d::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-9",
+      "property_name": "Recommended Phase II Dose (RP2D)",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-9",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "200 mg BID"
+    },
+    {
+      "singleton_id": "singleton::other_trial_registration::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+      "property_name": "Trial registration",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "NCT05123456; Phase I (dose-escalation and expansion); indications: hematologic and solid tumor malignancies"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_all_tumor_types_n_85::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-3",
+      "property_name": "ORR (ALL-TUMOR-TYPES-N-85)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-3",
+      "claim_type": "orr",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "25%"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_aml_patients::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-4",
+      "property_name": "ORR (AML-PATIENTS)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-4",
+      "claim_type": "orr",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "42%"
+    },
+    {
+      "singleton_id": "singleton::other_median_pfs_aml::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-5",
+      "property_name": "Median PFS (AML)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-5",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "4.8 months"
+    },
+    {
+      "singleton_id": "singleton::other_median_pfs_solid_tumors::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-6",
+      "property_name": "Median PFS (solid tumors)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-6",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "2.1 months"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_thrombocytopenia_all_grades::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-7",
+      "property_name": "Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-7",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "22%"
+    },
+    {
+      "singleton_id": "singleton::other_enrollment_period::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-2",
+      "property_name": "Enrollment period",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-2",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "March 2022 to September 2024"
+    },
+    {
+      "singleton_id": "singleton::other_number_of_sites::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-3",
+      "property_name": "Number of sites",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-3",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "12 sites"
+    },
+    {
+      "singleton_id": "singleton::other_dose_regimen_oral::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-4",
+      "property_name": "Dose regimen (oral)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-4",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "200 mg BID, continuous 28-day cycles"
+    },
+    {
+      "singleton_id": "singleton::other_response_assessment_criteria::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-5",
+      "property_name": "Response assessment criteria",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-5",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "RECIST 1.1 (solid tumors); IWG (hematologic malignancies)"
+    },
+    {
+      "singleton_id": "singleton::other_eligibility_ecog_performance_status::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-6",
+      "property_name": "Eligibility: ECOG performance status",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-6",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "0-1"
+    },
+    {
+      "singleton_id": "singleton::other_eligibility_prior_bet_inhibitor_therapy::NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-7",
+      "property_name": "Eligibility: prior BET inhibitor therapy",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-7",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "value_text": "No prior BET inhibitor therapy"
+    },
+    {
+      "singleton_id": "singleton::other_enrollment_all_indications::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-1",
+      "property_name": "Enrollment (all indications)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-1",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "250"
+    },
+    {
+      "singleton_id": "singleton::other_enrollment_nvx_0228_cohort::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-2",
+      "property_name": "Enrollment (NVX-0228 cohort)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-2",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "82"
+    },
+    {
+      "singleton_id": "singleton::other_enrollment_dlbcl_nvx_0228_cohort::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-3",
+      "property_name": "Enrollment (DLBCL, NVX-0228 cohort)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-3",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "52"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_dlbcl_nvx_0228::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-4",
+      "property_name": "ORR (DLBCL-NVX-0228)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-4",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "38%"
+    },
+    {
+      "singleton_id": "singleton::other_complete_response_rate_dlbcl_nvx_0228_cohort::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-5",
+      "property_name": "Complete response rate (DLBCL, NVX-0228 cohort)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-5",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "8%"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_myc_amplified_dlbcl_nvx_0228::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-6",
+      "property_name": "ORR (MYC-AMPLIFIED-DLBCL-NVX-0228)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-6",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "56%"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_non_myc_amplified_dlbcl_nvx_0228::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-7",
+      "property_name": "ORR (NON-MYC-AMPLIFIED-DLBCL-NVX-0228)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-7",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "29%"
+    },
+    {
+      "singleton_id": "singleton::other_enrollment_aml_nvx_0228_cohort::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-8",
+      "property_name": "Enrollment (AML, NVX-0228 cohort)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-8",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "30"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_aml_nvx_0228::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-9",
+      "property_name": "ORR (AML-NVX-0228)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4::claim-9",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "value_text": "40%"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_dlbcl::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+      "property_name": "ORR (DLBCL)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "value_text": "38%"
+    },
+    {
+      "singleton_id": "singleton::overall_response_rate_aml::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-2",
+      "property_name": "ORR (AML)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-2",
+      "claim_type": "orr",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "value_text": "40%"
+    },
+    {
+      "singleton_id": "singleton::other_favorable_efficacy_tolerability_vs_otx_015_and_plx_2853_qualitative::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-4",
+      "property_name": "Favorable efficacy/tolerability vs OTX-015 and PLX-2853 (qualitative)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-4",
+      "claim_type": "other",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "value_text": "NVX-0228 demonstrated a favorable balance of efficacy and tolerability compared to OTX-015 and PLX-2853."
+    }
+  ],
+  "singleton_count": 31
+}

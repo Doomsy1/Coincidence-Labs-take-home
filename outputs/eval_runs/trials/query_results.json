@@ -1,0 +1,443 @@
+{
+  "query": "What clinical trials have been conducted with NVX-0228?",
+  "query_plan": {
+    "category": "trials",
+    "must_have_properties": [
+      "trial_id",
+      "phase",
+      "indication",
+      "enrollment",
+      "primary_outcome",
+      "status",
+      "start_date",
+      "completion_date"
+    ],
+    "expected_units": [
+      "participants",
+      "%",
+      "months"
+    ],
+    "preferred_sections": [
+      "Results",
+      "Methods",
+      "Abstract"
+    ],
+    "follow_up_terms": [
+      "NVX0228",
+      "NVX 0228",
+      "clinicaltrials.gov",
+      "NCT",
+      "first-in-human",
+      "open-label",
+      "safety",
+      "efficacy",
+      "phase I",
+      "phase II"
+    ],
+    "comparison_rules": [
+      "trial_id is definitive for matching records",
+      "temporal_update: later data cuts or publications supersede earlier reports",
+      "different_population: separate cohorts, species, or indications should not be conflated",
+      "methodological_variation: differing endpoint definitions or assessment schedules may explain outcome differences",
+      "direct_conflict: if identical trial_id and timepoint report contradictory outcomes, flag for detailed reconciliation"
+    ],
+    "focus_entities": [
+      "NVX-0228",
+      "NVX0228",
+      "NCT"
+    ],
+    "disallowed_targets": [
+      "NVX-428",
+      "NVX-CoV2373",
+      "NVX-2373"
+    ],
+    "adaptive_query_templates": [
+      "NVX-0228 clinical trial NCT",
+      "NVX-0228 phase I trial results safety tolerability",
+      "NVX 0228 'first-in-human' clinicaltrials.gov",
+      "NVX0228 'open-label' 'efficacy' 'results'",
+      "NVX-0228 expanded cohort",
+      "NVX-0228 updated trial results"
+    ]
+  },
+  "retrieval_queries": [
+    "What clinical trials have been conducted with NVX-0228?",
+    "NVX-0228 trial_id",
+    "NVX-0228 phase",
+    "NVX-0228 indication",
+    "NVX-0228 enrollment",
+    "NVX-0228 primary_outcome",
+    "NVX-0228 status",
+    "NVX-0228 start_date",
+    "NVX-0228 completion_date",
+    "NVX0228",
+    "NVX 0228",
+    "NVX-0228 clinicaltrials.gov",
+    "NVX-0228 NCT",
+    "NVX-0228 first-in-human",
+    "NVX-0228 open-label",
+    "NVX-0228 safety",
+    "NVX-0228 efficacy",
+    "NVX-0228 phase I",
+    "NVX-0228 phase II"
+  ],
+  "scoring_weights": {
+    "dense": 0.65,
+    "lexical": 0.25,
+    "section_prior": 0.1
+  },
+  "selection_policy": {
+    "top_papers": 4,
+    "max_chunks_per_paper": 2,
+    "min_distinct_papers": 3,
+    "followup_chunks": []
+  },
+  "claim_summary": {
+    "claim_count": 37,
+    "raw_claim_count": 37,
+    "dropped_claim_count": 0,
+    "claims_by_type": {
+      "other": 23,
+      "ae_rate": 6,
+      "orr": 8
+    },
+    "claims_by_paper": {
+      "NVX-0228_Novel_BRD4_Inhibitor_2023": 9,
+      "NVX-0228_Updated_Phase1_Results_2025": 15,
+      "NVX-0228_Pharmacokinetic_Profile_2024": 0,
+      "BRD4_Inhibitors_Hematologic_Comparative_2024": 13
+    },
+    "claims_artifact": "query_claims.json"
+  },
+  "conflict_summary": {
+    "conflict_count": 3,
+    "statuses": {
+      "complementary_evidence": 1,
+      "temporal_update": 1,
+      "agreement": 1
+    },
+    "followup_triggered": false,
+    "followup_added_chunk_count": 0,
+    "conflicts_artifact": "query_conflicts.json"
+  },
+  "singleton_summary": {
+    "singleton_count": 31,
+    "singletons_artifact": "query_singletons.json"
+  },
+  "conflicts": [
+    {
+      "conflict_id": "conflict::indication::complementary_evidence",
+      "property_name": "Indication",
+      "grouping_key": "other::indication",
+      "comparison_scope": "property",
+      "comparison_key": "other::indication",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-3",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-3::claim-1"
+      ],
+      "reasoning": "Both claims refer to treatment for advanced, treatment-refractory malignancies and are consistent. Claim 1 specifies a Phase I cohort of patients with advanced hematologic malignancies refractory to \u22652 prior lines (NCT05123456), while Claim 2 states a broader indication of 'advanced malignancies refractory to standard therapy' without specifying disease type or prior-line requirement. Claim 2 therefore provides a broader/general statement that complements the more specific trial enrollment described in Claim 1.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::enrollment::temporal_update",
+      "property_name": "Enrollment",
+      "grouping_key": "other::enrollment",
+      "comparison_scope": "property",
+      "comparison_key": "other::enrollment",
+      "status": "temporal_update",
+      "participating_papers": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-4",
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-2"
+      ],
+      "reasoning": "Both claims refer to the same trial (NCT05123456, Phase I). Claim 1 reports 48 patients dosed (total at an earlier readout), while Claim 2 reports an expanded enrollment of 85 in a later abstract. The difference is best explained by enrollment increasing over time.",
+      "resolution_confidence": 0.95,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    },
+    {
+      "conflict_id": "conflict::grade_3_4_thrombocytopenia_incidence::agreement",
+      "property_name": "Grade 3/4 Thrombocytopenia incidence",
+      "grouping_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+      "comparison_scope": "property",
+      "comparison_key": "toxicity_event_rate::thrombocytopenia::grade-3-4",
+      "status": "agreement",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-8",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-3"
+      ],
+      "reasoning": "Both claims report Grade 3\u20134 thrombocytopenia as clinical adverse event rates and the numeric values (5% vs 8%) are materially consistent; no direct methodological or population-level contradiction is given (one is a Phase I trial with sample size 85, the other is a comparative discussion without sample size).",
+      "resolution_confidence": 0.8,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "top_papers": [
+    {
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "summary_id": "NVX-0228_Updated_Phase1_Results_2025::summary",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "dense_score": 0.6826217174530029,
+      "lexical_score": 1.0,
+      "final_score": 0.7619662880897522,
+      "score": 0.7619662880897522
+    },
+    {
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "summary_id": "NVX-0228_Pharmacokinetic_Profile_2024::summary",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "dense_score": 0.6454852819442749,
+      "lexical_score": 1.0,
+      "final_score": 0.7341139316558838,
+      "score": 0.7341139316558838
+    },
+    {
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "summary_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::summary",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "dense_score": 0.6216669082641602,
+      "lexical_score": 1.0,
+      "final_score": 0.7162501811981201,
+      "score": 0.7162501811981201
+    },
+    {
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "summary_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::summary",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "dense_score": 0.6148489713668823,
+      "lexical_score": 1.0,
+      "final_score": 0.7111366987228394,
+      "score": 0.7111366987228394
+    }
+  ],
+  "top_chunks": [
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Clinical Safety",
+      "page": 7,
+      "chunk_type": "text",
+      "dense_score": 0.7221056222915649,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7471580922603608,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "In the Phase I dose-escalation trial (NCT05123456), NVX-0228 was administered orally to 48 patients with advanced hematologic malignancies refractory to at least two prior lines of therapy. The most common treatment-related adverse events were mild thrombocytopenia observed in 15% of subjects (all G"
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Abstract",
+      "page": 0,
+      "chunk_type": "text",
+      "dense_score": 0.7239683866500854,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 0.8,
+      "final_score": 0.728182612657547,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "NVX-0228 is a selective BRD4-BD1 inhibitor in clinical development for hematologic and solid tumor malignancies. We report updated results from the Phase I dose-escalation and expansion study (NCT05123456). In an expanded patient population (n=85), NVX-0228 demonstrated an IC50 of 10.2 nM against BR"
+    },
+    {
+      "chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-3",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "paper_title": "Safety and Efficacy of NVX-0228: Updated Phase I Results",
+      "section": "Methods",
+      "page": 2,
+      "chunk_type": "text",
+      "dense_score": 0.7051915526390076,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 0.9,
+      "final_score": 0.7278553539514542,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "Patients were enrolled at 12 sites across the United States and Europe between March 2022 and September 2024. Eligible patients had histologically confirmed advanced malignancies refractory to standard therapy, ECOG performance status 0-1, adequate organ function, and no prior BET inhibitor therapy."
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Discussion",
+      "page": 10,
+      "chunk_type": "text",
+      "dense_score": 0.6740872263908386,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.5,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7207479745149613,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "Our comprehensive preclinical characterization of NVX-0228 supports its continued clinical development as an oral BRD4-BD1 selective inhibitor. The favorable PK profile, with a half-life of 6.2 hours and 68% bioavailability, is consistent with twice-daily oral dosing. The refined IC50 of 8.5 nM, det"
+    },
+    {
+      "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-4",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "section": "Results - Clinical Efficacy",
+      "page": 7,
+      "chunk_type": "text",
+      "dense_score": 0.6704130172729492,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 1.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7187271595001221,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "In the Phase II multicenter trial (NCT05234567), 250 patients with relapsed or refractory hematologic malignancies were enrolled across 28 sites. The NVX-0228 cohort (n=82) received 200 mg BID and showed an ORR of 38% in DLBCL (n=52), including 8% complete responses. Activity was particularly notabl"
+    },
+    {
+      "chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "paper_title": "BRD4 Inhibitors in Hematologic Malignancies: A Comparative Study",
+      "section": "Discussion",
+      "page": 15,
+      "chunk_type": "text",
+      "dense_score": 0.6460378766059875,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.7053208321332932,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "Our comparative study provides several important insights for the clinical development of BRD4 inhibitors in hematologic malignancies. First, NVX-0228 demonstrated a favorable balance of efficacy and tolerability compared to OTX-015 and PLX-2853. The ORR of 38% in DLBCL and 40% in AML, combined with"
+    },
+    {
+      "chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-4",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "paper_title": "NVX-0228: A Novel BRD4 Inhibitor with Potent Antitumor Activity",
+      "section": "Results - Selectivity",
+      "page": 5,
+      "chunk_type": "text",
+      "dense_score": 0.6331912279129028,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.6982551753520966,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "Selectivity profiling demonstrated that NVX-0228 is BD1-selective with approximately 50-fold selectivity over BD2 (BD1 IC50 = 12 nM; BD2 IC50 = 600 nM). This selectivity profile was consistent across orthogonal assay formats including AlphaScreen, TR-FRET, and isothermal titration calorimetry (ITC)."
+    },
+    {
+      "chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-4",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "paper_title": "Pharmacokinetic Profile of NVX-0228 in Preclinical Models",
+      "section": "Results - Pharmacokinetics in Cynomolgus Monkey",
+      "page": 5,
+      "chunk_type": "text",
+      "dense_score": 0.6059797406196594,
+      "lexical_score": 1.0,
+      "focus_score": 1.0,
+      "property_focus_score": 0.0,
+      "entity_focus_score": 1.0,
+      "target_penalty": 0.5,
+      "section_prior_score": 1.0,
+      "final_score": 0.6832888573408128,
+      "match_explanations": [
+        "focus:NVX-0228",
+        "penalty:NVX-428",
+        "penalty:NVX-CoV2373",
+        "penalty:NVX-2373"
+      ],
+      "content_preview": "Following oral administration at 10 mg/kg in cynomolgus monkeys (n=6), NVX-0228 was rapidly absorbed with a Tmax of 1.2 hours and a mean Cmax of 2,340 ng/mL. The terminal elimination half-life was 6.2 hours (range: 4.8-7.9 hours), and the oral bioavailability was 68% (range: 52-81%) relative to intr"
+    }
+  ],
+  "trace_artifact": "trace.json",
+  "trace_summary": {
+    "event_count": 9,
+    "steps": [
+      "query_received",
+      "query_planned",
+      "papers_ranked",
+      "chunks_selected_initial",
+      "claims_extracted",
+      "conflicts_grouped",
+      "adaptive_retrieval_skipped",
+      "chunks_selected_followup",
+      "final_synthesis_generated"
+    ],
+    "skipped_steps": [
+      "adaptive_retrieval_skipped",
+      "chunks_selected_followup"
+    ],
+    "models_used": [
+      "gpt-5-mini-2025-08-07",
+      "text-embedding-3-small"
+    ]
+  },
+  "answer_summary": {
+    "short_answer": "Two clinical trials: Phase I (NCT05123456) dose-escalation/expansion in advanced, treatment-refractory malignancies \u2014 initial n=48 (earlier readout) expanded to n=85; RP2D 200 mg BID; overall ORR 25% (AML ORR 42%), median PFS AML 4.8 mo; thrombocytopenia 22% (5% Grade 3\u20134) (NVX-0228_Updated_Phase1_Results_2025, p.1; NVX-0228_Novel_BRD4_Inhibitor_2023, p.8). Phase II (NCT05234567) multicenter trial with an NVX-0228 cohort (n=82, 200 mg BID) in relapsed/refractory hematologic malignancies \u2014 DLBCL cohort n=52 (ORR 38%, CR 8%; higher ORR in MYC\u2011amplified tumors), AML cohort n=30 (ORR 40%) (BRD4_Inhibitors_Hematologic_Comparative_2024, p.8). Primary outcome measures and formal trial status/completion dates are not explicitly reported in the provided excerpts; the Phase I enrollment period ran March 2022\u2013September 2024 (NVX-0228_Updated_Phase1_Results_2025, p.3).",
+    "answer_artifact": "query_answer.json",
+    "markdown_artifact": "query_answer.md",
+    "citation_count": 5,
+    "synthesis_model": "gpt-5-mini-2025-08-07"
+  }
+}

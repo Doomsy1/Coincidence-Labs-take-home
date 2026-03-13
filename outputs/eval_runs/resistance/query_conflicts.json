@@ -1,0 +1,31 @@
+{
+  "query": "What resistance mechanisms have been identified?",
+  "classification_model": "gpt-5-mini-2025-08-07",
+  "conflicts": [
+    {
+      "conflict_id": "conflict::brd4_phosphorylation_prevalence_s492_s498::complementary_evidence",
+      "property_name": "BRD4 phosphorylation prevalence (S492/S498)",
+      "grouping_key": "resistance_phosphorylation_prevalence::brd4-s492-s498",
+      "comparison_scope": "property",
+      "comparison_key": "resistance_phosphorylation_prevalence::brd4-s492-s498",
+      "status": "complementary_evidence",
+      "participating_papers": [
+        "BRD4_Inhibitors_Hematologic_Comparative_2024",
+        "NVX-0228_Updated_Phase1_Results_2025"
+      ],
+      "claim_ids": [
+        "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-2",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-3",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+        "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-2"
+      ],
+      "reasoning": "All claims consistently indicate BRD4 S492/S498 phosphorylation is associated with acquired/progression samples (3/8 in one cohort; 9/14 in progression biopsies with 0/14 at matched baseline), provide mechanistic support (~40-fold reduction in NVX-0228 binding affinity), label it a dominant resistance mechanism, and propose CK2 inhibitor combinations. The claims add complementary prevalence, temporal (baseline vs progression), mechanistic, and therapeutic-suggestion evidence without contradiction.",
+      "resolution_confidence": 0.9,
+      "needs_more_retrieval": false,
+      "recommended_followup_queries": []
+    }
+  ],
+  "conflict_count": 1
+}

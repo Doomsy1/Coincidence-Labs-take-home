@@ -1,0 +1,141 @@
+{
+  "query": "What toxicity was observed with NVX-0228?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::toxicity_event_rate_grade_1_2_thrombocytopenia_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-1",
+      "property_name": "Grade 1 2 Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-1",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "15% (all Grade 1-2)"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_dlt_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-4",
+      "property_name": "Dlt incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5::claim-4",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-5",
+      "value_text": "No dose-limiting toxicities observed at doses up to 150 mg BID"
+    },
+    {
+      "singleton_id": "singleton::other_thrombocytopenia_primary_safety_concern::NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+      "property_name": "Thrombocytopenia (primary safety concern)",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "claim_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8::claim-1",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-8",
+      "value_text": "Thrombocytopenia remains the primary safety concern"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_neutropenia_all_grades::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-3",
+      "property_name": "Neutropenia incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-3",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "22%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_neutropenia_grade_3_4::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-4",
+      "property_name": "Grade 3/4 Neutropenia incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-4",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "5%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_diarrhea_all_grades::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-7",
+      "property_name": "Diarrhea incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-7",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "24%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_diarrhea_grade_3_4::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-8",
+      "property_name": "Grade 3/4 Diarrhea incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-8",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "2%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_fatigue_grade_3_4::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-10",
+      "property_name": "Grade 3/4 Fatigue incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-10",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "1%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_elevated_alt_all_grades::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-13",
+      "property_name": "Elevated Alt incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-13",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "12%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_elevated_alt_grade_3_4::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-14",
+      "property_name": "Grade 3/4 Elevated Alt incidence",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5::claim-14",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-5",
+      "value_text": "2%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_grade_thrombocytopenia_all_grades::NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+      "property_name": "Grade Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1::claim-1",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-1",
+      "value_text": "22%"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_thrombocytopenia_risk_all_grades::NVX-0228_Updated_Phase1_Results_2025::chunk-7::claim-1",
+      "property_name": "Thrombocytopenia Risk incidence",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-7::claim-1",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-7",
+      "value_text": "Steady-state AUC correlated with thrombocytopenia risk (p=0.008)"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_mild_thrombocytopenia_all_grades::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-1",
+      "property_name": "Mild Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8::claim-1",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-8",
+      "value_text": "15% of patients"
+    },
+    {
+      "singleton_id": "singleton::toxicity_event_rate_dose_limiting_thrombocytopenia_all_grades::NVX-0228_Pharmacokinetic_Profile_2024::chunk-6::claim-1",
+      "property_name": "Dose Limiting Thrombocytopenia incidence",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "claim_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6::claim-1",
+      "claim_type": "ae_rate",
+      "source_chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6",
+      "value_text": "32%"
+    },
+    {
+      "singleton_id": "singleton::other_primary_dose_limiting_toxicity::NVX-0228_Pharmacokinetic_Profile_2024::chunk-6::claim-3",
+      "property_name": "Primary dose-limiting toxicity",
+      "paper_id": "NVX-0228_Pharmacokinetic_Profile_2024",
+      "claim_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6::claim-3",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Pharmacokinetic_Profile_2024::chunk-6",
+      "value_text": "Thrombocytopenia"
+    }
+  ],
+  "singleton_count": 15
+}

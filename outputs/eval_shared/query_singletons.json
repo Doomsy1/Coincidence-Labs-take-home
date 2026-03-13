@@ -1,0 +1,186 @@
+{
+  "query": "What resistance mechanisms have been identified?",
+  "singletons": [
+    {
+      "singleton_id": "singleton::ck2_mediated_brd4_phosphorylation_s492_s498::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-1",
+      "property_name": "ck2-mediated brd4 phosphorylation (s492/s498)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "3/8 (37.5%) of acquired-resistance patients"
+    },
+    {
+      "singleton_id": "singleton::brd4_expression_downregulation::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-2",
+      "property_name": "brd4 expression downregulation",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-2",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "2/8 (25%) of acquired-resistance patients"
+    },
+    {
+      "singleton_id": "singleton::brd2_brd3_compensation_activation_of_alternative_enhancer_pathways::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-3",
+      "property_name": "brd2/brd3 compensation (activation of alternative enhancer pathways)",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-3",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "2/8 (25%) of acquired-resistance patients"
+    },
+    {
+      "singleton_id": "singleton::no_identifiable_resistance_mechanism::NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-4",
+      "property_name": "no identifiable resistance mechanism",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6::claim-4",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-6",
+      "value_text": "1/8 (12.5%) of acquired-resistance patients"
+    },
+    {
+      "singleton_id": "singleton::brd4_s492_s498_phosphorylation_prevalence_in_progression_biopsies::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-1",
+      "property_name": "brd4 s492/s498 phosphorylation prevalence in progression biopsies",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "9/14 (64%) progression samples; 0/14 matched baseline samples"
+    },
+    {
+      "singleton_id": "singleton::nvx_0228_binding_affinity_to_brd4_bd1_effect_of_s492_s498_phosphorylation::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-2",
+      "property_name": "nvx-0228 binding affinity to brd4 bd1 (effect of s492/s498 phosphorylation)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-2",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "approximately 40-fold reduction in binding affinity"
+    },
+    {
+      "singleton_id": "singleton::spop_mutation_prevalence_in_progression_biopsies::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-3",
+      "property_name": "spop mutation prevalence in progression biopsies",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-3",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "3/14 (21%) progression samples"
+    },
+    {
+      "singleton_id": "singleton::myc_amplification_prevalence_in_progression_biopsies_brd4_independent::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-4",
+      "property_name": "myc amplification prevalence in progression biopsies (brd4-independent)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6::claim-4",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-6",
+      "value_text": "2/14 (14%) progression samples"
+    },
+    {
+      "singleton_id": "singleton::resistance_mechanism_ck2_mediated_brd4_phosphorylation::NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "property_name": "resistance mechanism: ck2-mediated brd4 phosphorylation",
+      "paper_id": "NVX-0228_Updated_Phase1_Results_2025",
+      "claim_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Updated_Phase1_Results_2025::chunk-9",
+      "value_text": "CK2-mediated BRD4 phosphorylation identified as a resistance mechanism to NVX-0228"
+    },
+    {
+      "singleton_id": "singleton::resistance_vulnerability_alterations_in_bd1_za_and_bc_loop_regions::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-1",
+      "property_name": "resistance vulnerability: alterations in bd1 za and bc loop regions",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "NVX-0228 may be vulnerable to alterations in the ZA and BC loop regions of BD1"
+    },
+    {
+      "singleton_id": "singleton::resistance_robustness_to_mutations_in_bd1_acetyl_lysine_pocket::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-2",
+      "property_name": "resistance robustness to mutations in bd1 acetyl-lysine pocket",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-2",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "NVX-0228 may be resistant to mutations in the acetyl-lysine binding pocket"
+    },
+    {
+      "singleton_id": "singleton::mechanism_of_action_allosteric_modulation_of_brd4_bd1::NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-3",
+      "property_name": "mechanism of action: allosteric modulation of brd4 bd1",
+      "paper_id": "NVX-0228_Structural_Basis_Selectivity_2023",
+      "claim_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8::claim-3",
+      "claim_type": "mechanism",
+      "source_chunk_id": "NVX-0228_Structural_Basis_Selectivity_2023::chunk-8",
+      "value_text": "NVX-0228 functions as an allosteric modulator that induces conformational change in BD1"
+    },
+    {
+      "singleton_id": "singleton::brd4_phosphorylation_at_s492_s498_resistance_mechanism::BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+      "property_name": "brd4 phosphorylation at s492/s498 (resistance mechanism)",
+      "paper_id": "BRD4_Inhibitors_Hematologic_Comparative_2024",
+      "claim_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8::claim-1",
+      "claim_type": "resistance_mechanism",
+      "source_chunk_id": "BRD4_Inhibitors_Hematologic_Comparative_2024::chunk-8",
+      "value_text": "BRD4 phosphorylation at S492/S498 identified as a dominant resistance mechanism"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_aml::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-1",
+      "property_name": "progressive disease prevalence (pd) \u2014 aml",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-1",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "3/12 (25%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_dlbcl::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-2",
+      "property_name": "progressive disease prevalence (pd) \u2014 dlbcl",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-2",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "4/10 (40%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_mm::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-3",
+      "property_name": "progressive disease prevalence (pd) \u2014 mm",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-3",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "4/8 (50%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_nhl_other::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-4",
+      "property_name": "progressive disease prevalence (pd) \u2014 nhl-other",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-4",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "3/6 (50%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_mds::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-5",
+      "property_name": "progressive disease prevalence (pd) \u2014 mds",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-5",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "2/5 (40%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_cml::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-6",
+      "property_name": "progressive disease prevalence (pd) \u2014 cml",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-6",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "2/4 (50%)"
+    },
+    {
+      "singleton_id": "singleton::progressive_disease_prevalence_pd_all::NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-7",
+      "property_name": "progressive disease prevalence (pd) \u2014 all",
+      "paper_id": "NVX-0228_Novel_BRD4_Inhibitor_2023",
+      "claim_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6::claim-7",
+      "claim_type": "other",
+      "source_chunk_id": "NVX-0228_Novel_BRD4_Inhibitor_2023::chunk-6",
+      "value_text": "2/3 (66.7%)"
+    }
+  ],
+  "singleton_count": 20
+}

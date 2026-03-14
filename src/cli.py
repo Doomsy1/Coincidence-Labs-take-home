@@ -124,7 +124,6 @@ def _build_pipeline_artifacts(
 def main(argv: Sequence[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
-    config = AppConfig.from_env(args.env_file)
     manifest, embedded = _build_pipeline_artifacts(
         data_dir=args.data_dir,
         output_dir=args.output_dir,
@@ -133,6 +132,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     payload: dict[str, object] = {"manifest": manifest}
     if args.query:
+        config = AppConfig.from_env(args.env_file)
         query_result = run_query(
             embedded=embedded,
             embedder=OpenAIEmbedder.from_config(config),

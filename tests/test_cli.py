@@ -363,6 +363,38 @@ def test_main_with_query_writes_query_results_artifact(tmp_path: Path, monkeypat
     assert "What is the IC50 of NVX-0228?" in stdout.getvalue()
 
 
+def test_main_without_query_reuses_cached_artifacts_without_loading_config(monkeypatch):
+    manifest = {
+        "created_at": "2026-03-13T00:00:00+00:00",
+        "data_dir": "data",
+        "output_dir": "outputs",
+        "embedding_model": "text-embedding-3-small",
+        "chunk_count": 60,
+        "paper_summary_count": 5,
+        "chunk_matrix_shape": [60, 1536],
+        "paper_summary_matrix_shape": [5, 1536],
+        "artifacts": {
+            "normalized_chunks": "normalized_chunks.jsonl",
+            "paper_summaries": "paper_summaries.jsonl",
+            "embeddings": "embeddings.npz",
+        },
+    }
+
+    def fail_from_env(_env_file=".env"):
+        raise AssertionError("AppConfig.from_env should not be called when no query is requested")
+
+    monkeypatch.setattr("cli.AppConfig.from_env", fail_from_env)
+    monkeypatch.setattr("cli._build_pipeline_artifacts", lambda **kwargs: (manifest, object()))
+
+    stdout = io.StringIO()
+    monkeypatch.setattr("sys.stdout", stdout)
+
+    exit_code = main(["--output-dir", "outputs"])
+
+    assert exit_code == 0
+    assert json.loads(stdout.getvalue()) == {"manifest": manifest}
+
+
 def test_run_query_does_not_trace_final_synthesis_when_query_results_write_fails(tmp_path: Path, monkeypatch):
     data_dir = Path(__file__).resolve().parents[1] / "data"
     output_dir = tmp_path / "outputs"

@@ -117,9 +117,8 @@ This means the final LLM call receives structured claims and conflict analyses r
 
 ## Evaluation Snapshot
 
-Based on the checked-in outputs in `outputs/eval_runs/` and the final write-up in
-`outputs/pipeline_evaluation_final.md`, the current system performance across the 5 required
-queries is:
+Based on the checked-in outputs in `outputs/eval_runs/`, the current system performance across the
+5 required queries is:
 
 | Query | Current Outcome | Main Strength | Main Limitation |
 |---|---|---|---|

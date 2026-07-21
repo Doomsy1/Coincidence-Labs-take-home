@@ -160,3 +160,7 @@ The directory `outputs/example_adaptive_retrieval/` contains a complete trace of
 9. `final_synthesis_generated` -- synthesis incorporates both passes
 
 Steps 7-8 only happen because the pipeline discovered conflicts in step 6. For queries like "What is the mechanism of action?" where papers largely agree, the pipeline skips adaptive retrieval entirely. This is the conflict-driven behavior change: the system's retrieval depth adapts to the agreement level of the evidence it finds.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
